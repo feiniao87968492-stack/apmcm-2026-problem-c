@@ -1,596 +1,325 @@
 feature,call,value,unit,status
-Q25,flat,647.0,Frequency (Hz),observed
-Q25,flat,498.0,Frequency (Hz),observed
-Q25,flat,474.0,Frequency (Hz),observed
-Q25,flat,336.0,Frequency (Hz),observed
-Q25,flat,363.0,Frequency (Hz),observed
-Q25,flat,550.0,Frequency (Hz),observed
-Q25,flat,462.0,Frequency (Hz),observed
-Q25,flat,563.0,Frequency (Hz),observed
-Q25,flat,868.0,Frequency (Hz),observed
-Q25,flat,832.0,Frequency (Hz),observed
-Q25,flat,385.0,Frequency (Hz),observed
-Q25,flat,363.0,Frequency (Hz),observed
-Q25,flat,619.0,Frequency (Hz),observed
-Q25,flat,484.0,Frequency (Hz),observed
-Q25,flat,606.0,Frequency (Hz),observed
-Q25,flat,588.0,Frequency (Hz),observed
-Q25,flat,615.0,Frequency (Hz),observed
-Q25,flat,858.0,Frequency (Hz),observed
-Q25,flat,626.0,Frequency (Hz),observed
-Q25,flat,522.0,Frequency (Hz),observed
-Q25,flat,484.0,Frequency (Hz),observed
-Q25,flat,518.0,Frequency (Hz),observed
-Q25,flat,437.0,Frequency (Hz),observed
-Q25,flat,621.0,Frequency (Hz),observed
-Q25,flat,609.0,Frequency (Hz),observed
-Q25,flat,525.0,Frequency (Hz),observed
-Q25,flat,484.0,Frequency (Hz),observed
-Q25,flat,833.0,Frequency (Hz),observed
-Q25,flat,580.0,Frequency (Hz),observed
-Q25,flat,590.0,Frequency (Hz),observed
-Q25,flat,489.0,Frequency (Hz),observed
-Q25,flat,395.0,Frequency (Hz),observed
-Q25,flat,708.0,Frequency (Hz),observed
-Q25,flat,723.0,Frequency (Hz),observed
-Q25,flat,644.0,Frequency (Hz),observed
-Q25,flat,578.0,Frequency (Hz),observed
-Q25,flat,492.0,Frequency (Hz),observed
-Q25,flat,336.0,Frequency (Hz),observed
-Q25,flat,470.0,Frequency (Hz),observed
-Q25,flat,750.0,Frequency (Hz),observed
-Q25,flat,372.0,Frequency (Hz),observed
-Q25,flat,414.0,Frequency (Hz),observed
-Q25,flat,870.0,Frequency (Hz),observed
-Q25,flat,339.0,Frequency (Hz),observed
-Q25,mod,644.0,Frequency (Hz),observed
-Q25,mod,830.0,Frequency (Hz),observed
-Q25,mod,524.0,Frequency (Hz),observed
-Q25,mod,418.0,Frequency (Hz),observed
-Q25,mod,509.0,Frequency (Hz),observed
-Q25,mod,780.0,Frequency (Hz),observed
-Q25,mod,480.0,Frequency (Hz),observed
-Q25,mod,615.0,Frequency (Hz),observed
-Q25,mod,498.0,Frequency (Hz),observed
-Q25,mod,556.0,Frequency (Hz),observed
-Q25,mod,499.0,Frequency (Hz),observed
-Q25,mod,468.0,Frequency (Hz),observed
-Q25,mod,546.0,Frequency (Hz),observed
-Q25,mod,549.0,Frequency (Hz),observed
-Q25,mod,815.0,Frequency (Hz),observed
-Q25,mod,843.0,Frequency (Hz),observed
-Q25,mod,503.0,Frequency (Hz),observed
-Q25,mod,534.0,Frequency (Hz),observed
-Q25,mod,461.0,Frequency (Hz),observed
-Q25,mod,561.0,Frequency (Hz),observed
-Q25,mod,621.0,Frequency (Hz),observed
-Q25,mod,604.0,Frequency (Hz),observed
-Q25,mod,375.0,Frequency (Hz),observed
-Q25,mod,527.0,Frequency (Hz),observed
-Q25,mod,774.0,Frequency (Hz),observed
-Q25,mod,480.0,Frequency (Hz),observed
-Q25,mod,495.0,Frequency (Hz),observed
-Q25,mod,468.0,Frequency (Hz),observed
-Q25,mod,515.0,Frequency (Hz),observed
-Q25,mod,546.0,Frequency (Hz),observed
-Q25,mod,432.0,Frequency (Hz),observed
-Q25,mod,470.0,Frequency (Hz),observed
-Q25,mod,468.0,Frequency (Hz),observed
-Q25,mod,341.0,Frequency (Hz),observed
-Q25,mod,333.0,Frequency (Hz),observed
-Q25,mod,439.0,Frequency (Hz),observed
-Q25,mod,410.0,Frequency (Hz),observed
-Q25,mod,445.0,Frequency (Hz),observed
-Q25,mod,395.0,Frequency (Hz),observed
-Q25,mod,458.0,Frequency (Hz),observed
-Q25,tv,583.0,Frequency (Hz),observed
-Q25,tv,537.0,Frequency (Hz),observed
-Q25,tv,632.0,Frequency (Hz),observed
-Q25,tv,572.0,Frequency (Hz),observed
-Q25,tv,432.0,Frequency (Hz),observed
-Q25,tv,629.0,Frequency (Hz),observed
-Q25,tv,618.0,Frequency (Hz),observed
-Q25,tv,445.0,Frequency (Hz),observed
-Q25,tv,544.0,Frequency (Hz),observed
-Q25,tv,771.0,Frequency (Hz),observed
-Q25,tv,468.0,Frequency (Hz),observed
-Q25,tv,600.0,Frequency (Hz),observed
-Q25,tv,524.0,Frequency (Hz),observed
-Q25,tv,909.0,Frequency (Hz),observed
-Q25,tv,357.0,Frequency (Hz),observed
-Q25,tv,445.0,Frequency (Hz),observed
-Q25,tv,357.0,Frequency (Hz),observed
-Q25,tv,410.0,Frequency (Hz),observed
-Q25,tv,385.0,Frequency (Hz),observed
-Q25,tv,452.0,Frequency (Hz),observed
-Q25,tv,522.0,Frequency (Hz),observed
-Q25,tv,322.0,Frequency (Hz),observed
-Q25,tv,398.0,Frequency (Hz),observed
-Q25,tv,345.0,Frequency (Hz),observed
-Q50,flat,960.0,Frequency (Hz),observed
-Q50,flat,960.0,Frequency (Hz),observed
-Q50,flat,928.0,Frequency (Hz),observed
-Q50,flat,716.0,Frequency (Hz),observed
-Q50,flat,785.0,Frequency (Hz),observed
-Q50,flat,826.0,Frequency (Hz),observed
-Q50,flat,817.0,Frequency (Hz),observed
-Q50,flat,840.0,Frequency (Hz),observed
-Q50,flat,1091.0,Frequency (Hz),observed
-Q50,flat,933.0,Frequency (Hz),observed
-Q50,flat,936.0,Frequency (Hz),observed
-Q50,flat,890.0,Frequency (Hz),observed
-Q50,flat,928.0,Frequency (Hz),observed
-Q50,flat,892.0,Frequency (Hz),observed
-Q50,flat,902.0,Frequency (Hz),observed
-Q50,flat,884.0,Frequency (Hz),observed
-Q50,flat,914.0,Frequency (Hz),observed
-Q50,flat,905.0,Frequency (Hz),observed
-Q50,flat,934.0,Frequency (Hz),observed
-Q50,flat,777.0,Frequency (Hz),observed
-Q50,flat,975.0,Frequency (Hz),observed
-Q50,flat,963.0,Frequency (Hz),observed
-Q50,flat,994.0,Frequency (Hz),observed
-Q50,flat,937.0,Frequency (Hz),observed
-Q50,flat,911.0,Frequency (Hz),observed
-Q50,flat,786.0,Frequency (Hz),observed
-Q50,flat,925.0,Frequency (Hz),observed
-Q50,flat,1107.0,Frequency (Hz),observed
-Q50,flat,856.0,Frequency (Hz),observed
-Q50,flat,877.0,Frequency (Hz),observed
-Q50,flat,1004.0,Frequency (Hz),observed
-Q50,flat,937.0,Frequency (Hz),observed
-Q50,flat,987.0,Frequency (Hz),observed
-Q50,flat,916.0,Frequency (Hz),observed
-Q50,flat,924.0,Frequency (Hz),observed
-Q50,flat,865.0,Frequency (Hz),observed
-Q50,flat,752.0,Frequency (Hz),observed
-Q50,flat,533.0,Frequency (Hz),observed
-Q50,flat,751.0,Frequency (Hz),observed
-Q50,flat,1035.0,Frequency (Hz),observed
-Q50,flat,793.0,Frequency (Hz),observed
-Q50,flat,824.0,Frequency (Hz),observed
-Q50,flat,903.0,Frequency (Hz),observed
-Q50,flat,761.0,Frequency (Hz),observed
-Q50,mod,959.0,Frequency (Hz),observed
-Q50,mod,912.0,Frequency (Hz),observed
-Q50,mod,892.0,Frequency (Hz),observed
-Q50,mod,900.0,Frequency (Hz),observed
-Q50,mod,782.0,Frequency (Hz),observed
-Q50,mod,839.0,Frequency (Hz),observed
-Q50,mod,859.0,Frequency (Hz),observed
-Q50,mod,931.0,Frequency (Hz),observed
-Q50,mod,900.0,Frequency (Hz),observed
-Q50,mod,843.0,Frequency (Hz),observed
-Q50,mod,834.0,Frequency (Hz),observed
-Q50,mod,881.0,Frequency (Hz),observed
-Q50,mod,804.0,Frequency (Hz),observed
-Q50,mod,805.0,Frequency (Hz),observed
-Q50,mod,1025.0,Frequency (Hz),observed
-Q50,mod,1086.0,Frequency (Hz),observed
-Q50,mod,795.0,Frequency (Hz),observed
-Q50,mod,824.0,Frequency (Hz),observed
-Q50,mod,738.0,Frequency (Hz),observed
-Q50,mod,884.0,Frequency (Hz),observed
-Q50,mod,928.0,Frequency (Hz),observed
-Q50,mod,899.0,Frequency (Hz),observed
-Q50,mod,899.0,Frequency (Hz),observed
-Q50,mod,788.0,Frequency (Hz),observed
-Q50,mod,943.0,Frequency (Hz),observed
-Q50,mod,840.0,Frequency (Hz),observed
-Q50,mod,840.0,Frequency (Hz),observed
-Q50,mod,854.0,Frequency (Hz),observed
-Q50,mod,823.0,Frequency (Hz),observed
-Q50,mod,848.0,Frequency (Hz),observed
-Q50,mod,817.0,Frequency (Hz),observed
-Q50,mod,757.0,Frequency (Hz),observed
-Q50,mod,881.0,Frequency (Hz),observed
-Q50,mod,796.0,Frequency (Hz),observed
-Q50,mod,770.0,Frequency (Hz),observed
-Q50,mod,875.0,Frequency (Hz),observed
-Q50,mod,902.0,Frequency (Hz),observed
-Q50,mod,934.0,Frequency (Hz),observed
-Q50,mod,870.0,Frequency (Hz),observed
-Q50,mod,870.0,Frequency (Hz),observed
-Q50,tv,943.0,Frequency (Hz),observed
-Q50,tv,840.0,Frequency (Hz),observed
-Q50,tv,916.0,Frequency (Hz),observed
-Q50,tv,877.0,Frequency (Hz),observed
-Q50,tv,839.0,Frequency (Hz),observed
-Q50,tv,854.0,Frequency (Hz),observed
-Q50,tv,956.0,Frequency (Hz),observed
-Q50,tv,899.0,Frequency (Hz),observed
-Q50,tv,843.0,Frequency (Hz),observed
-Q50,tv,889.0,Frequency (Hz),observed
-Q50,tv,744.0,Frequency (Hz),observed
-Q50,tv,900.0,Frequency (Hz),observed
-Q50,tv,770.0,Frequency (Hz),observed
-Q50,tv,1013.0,Frequency (Hz),observed
-Q50,tv,837.0,Frequency (Hz),observed
-Q50,tv,840.0,Frequency (Hz),observed
-Q50,tv,875.0,Frequency (Hz),observed
-Q50,tv,839.0,Frequency (Hz),observed
-Q50,tv,717.0,Frequency (Hz),observed
-Q50,tv,846.0,Frequency (Hz),observed
-Q50,tv,864.0,Frequency (Hz),observed
-Q50,tv,751.0,Frequency (Hz),observed
-Q50,tv,656.0,Frequency (Hz),observed
-Q50,tv,796.0,Frequency (Hz),observed
-Q75,flat,1007.0,Frequency (Hz),observed
-Q75,flat,1113.0,Frequency (Hz),observed
-Q75,flat,1148.0,Frequency (Hz),observed
-Q75,flat,958.0,Frequency (Hz),observed
-Q75,flat,870.0,Frequency (Hz),observed
-Q75,flat,834.0,Frequency (Hz),observed
-Q75,flat,851.0,Frequency (Hz),observed
-Q75,flat,1110.0,Frequency (Hz),observed
-Q75,flat,1229.0,Frequency (Hz),observed
-Q75,flat,1242.0,Frequency (Hz),observed
-Q75,flat,949.0,Frequency (Hz),observed
-Q75,flat,936.0,Frequency (Hz),observed
-Q75,flat,959.0,Frequency (Hz),observed
-Q75,flat,1003.0,Frequency (Hz),observed
-Q75,flat,1195.0,Frequency (Hz),observed
-Q75,flat,1171.0,Frequency (Hz),observed
-Q75,flat,1207.0,Frequency (Hz),observed
-Q75,flat,1198.0,Frequency (Hz),observed
-Q75,flat,1224.0,Frequency (Hz),observed
-Q75,flat,1019.0,Frequency (Hz),observed
-Q75,flat,1294.0,Frequency (Hz),observed
-Q75,flat,1277.0,Frequency (Hz),observed
-Q75,flat,1318.0,Frequency (Hz),observed
-Q75,flat,1215.0,Frequency (Hz),observed
-Q75,flat,955.0,Frequency (Hz),observed
-Q75,flat,1037.0,Frequency (Hz),observed
-Q75,flat,974.0,Frequency (Hz),observed
-Q75,flat,1139.0,Frequency (Hz),observed
-Q75,flat,1135.0,Frequency (Hz),observed
-Q75,flat,1098.0,Frequency (Hz),observed
-Q75,flat,1256.0,Frequency (Hz),observed
-Q75,flat,1187.0,Frequency (Hz),observed
-Q75,flat,1248.0,Frequency (Hz),observed
-Q75,flat,1054.0,Frequency (Hz),observed
-Q75,flat,969.0,Frequency (Hz),observed
-Q75,flat,969.0,Frequency (Hz),observed
-Q75,flat,990.0,Frequency (Hz),observed
-Q75,flat,1054.0,Frequency (Hz),observed
-Q75,flat,996.0,Frequency (Hz),observed
-Q75,flat,1067.0,Frequency (Hz),observed
-Q75,flat,1125.0,Frequency (Hz),observed
-Q75,flat,1100.0,Frequency (Hz),observed
-Q75,flat,1173.0,Frequency (Hz),observed
-Q75,flat,1048.0,Frequency (Hz),observed
-Q75,mod,1199.0,Frequency (Hz),observed
-Q75,mod,1149.0,Frequency (Hz),observed
-Q75,mod,1101.0,Frequency (Hz),observed
-Q75,mod,1187.0,Frequency (Hz),observed
-Q75,mod,1007.0,Frequency (Hz),observed
-Q75,mod,1094.0,Frequency (Hz),observed
-Q75,mod,1034.0,Frequency (Hz),observed
-Q75,mod,1101.0,Frequency (Hz),observed
-Q75,mod,1064.0,Frequency (Hz),observed
-Q75,mod,1056.0,Frequency (Hz),observed
-Q75,mod,1037.0,Frequency (Hz),observed
-Q75,mod,1149.0,Frequency (Hz),observed
-Q75,mod,1067.0,Frequency (Hz),observed
-Q75,mod,1062.0,Frequency (Hz),observed
-Q75,mod,1274.0,Frequency (Hz),observed
-Q75,mod,1231.0,Frequency (Hz),observed
-Q75,mod,978.0,Frequency (Hz),observed
-Q75,mod,1015.0,Frequency (Hz),observed
-Q75,mod,949.0,Frequency (Hz),observed
-Q75,mod,1157.0,Frequency (Hz),observed
-Q75,mod,1189.0,Frequency (Hz),observed
-Q75,mod,1157.0,Frequency (Hz),observed
-Q75,mod,1160.0,Frequency (Hz),observed
-Q75,mod,927.0,Frequency (Hz),observed
-Q75,mod,1224.0,Frequency (Hz),observed
-Q75,mod,966.0,Frequency (Hz),observed
-Q75,mod,1107.0,Frequency (Hz),observed
-Q75,mod,1136.0,Frequency (Hz),observed
-Q75,mod,1101.0,Frequency (Hz),observed
-Q75,mod,1116.0,Frequency (Hz),observed
-Q75,mod,1133.0,Frequency (Hz),observed
-Q75,mod,1004.0,Frequency (Hz),observed
-Q75,mod,1158.0,Frequency (Hz),observed
-Q75,mod,1064.0,Frequency (Hz),observed
-Q75,mod,941.0,Frequency (Hz),observed
-Q75,mod,1019.0,Frequency (Hz),observed
-Q75,mod,1075.0,Frequency (Hz),observed
-Q75,mod,987.0,Frequency (Hz),observed
-Q75,mod,1139.0,Frequency (Hz),observed
-Q75,mod,1044.0,Frequency (Hz),observed
-Q75,tv,1218.0,Frequency (Hz),observed
-Q75,tv,966.0,Frequency (Hz),observed
-Q75,tv,1089.0,Frequency (Hz),observed
-Q75,tv,1085.0,Frequency (Hz),observed
-Q75,tv,975.0,Frequency (Hz),observed
-Q75,tv,1034.0,Frequency (Hz),observed
-Q75,tv,1111.0,Frequency (Hz),observed
-Q75,tv,1198.0,Frequency (Hz),observed
-Q75,tv,1031.0,Frequency (Hz),observed
-Q75,tv,1113.0,Frequency (Hz),observed
-Q75,tv,925.0,Frequency (Hz),observed
-Q75,tv,1127.0,Frequency (Hz),observed
-Q75,tv,1019.0,Frequency (Hz),observed
-Q75,tv,1299.0,Frequency (Hz),observed
-Q75,tv,1101.0,Frequency (Hz),observed
-Q75,tv,1081.0,Frequency (Hz),observed
-Q75,tv,1142.0,Frequency (Hz),observed
-Q75,tv,1116.0,Frequency (Hz),observed
-Q75,tv,955.0,Frequency (Hz),observed
-Q75,tv,1045.0,Frequency (Hz),observed
-Q75,tv,949.0,Frequency (Hz),observed
-Q75,tv,1170.0,Frequency (Hz),observed
-Q75,tv,1016.0,Frequency (Hz),observed
-Q75,tv,1037.0,Frequency (Hz),observed
-Fpeak,flat,972.0,Frequency (Hz),observed
-Fpeak,flat,333.0,Frequency (Hz),observed
-Fpeak,flat,928.0,Frequency (Hz),observed
-Fpeak,flat,952.0,Frequency (Hz),observed
-Fpeak,flat,802.0,Frequency (Hz),observed
-Fpeak,flat,826.0,Frequency (Hz),observed
-Fpeak,flat,823.0,Frequency (Hz),observed
-Fpeak,flat,848.0,Frequency (Hz),observed
-Fpeak,flat,909.0,Frequency (Hz),observed
-Fpeak,flat,933.0,Frequency (Hz),observed
-Fpeak,flat,944.0,Frequency (Hz),observed
-Fpeak,flat,931.0,Frequency (Hz),observed
-Fpeak,flat,949.0,Frequency (Hz),observed
-Fpeak,flat,900.0,Frequency (Hz),observed
-Fpeak,flat,597.0,Frequency (Hz),observed
-Fpeak,flat,878.0,Frequency (Hz),observed
-Fpeak,flat,914.0,Frequency (Hz),observed
-Fpeak,flat,899.0,Frequency (Hz),observed
-Fpeak,flat,931.0,Frequency (Hz),observed
-Fpeak,flat,777.0,Frequency (Hz),observed
-Fpeak,flat,978.0,Frequency (Hz),observed
-Fpeak,flat,963.0,Frequency (Hz),observed
-Fpeak,flat,1001.0,Frequency (Hz),observed
-Fpeak,flat,934.0,Frequency (Hz),observed
-Fpeak,flat,911.0,Frequency (Hz),observed
-Fpeak,flat,786.0,Frequency (Hz),observed
-Fpeak,flat,968.0,Frequency (Hz),observed
-Fpeak,flat,1104.0,Frequency (Hz),observed
-Fpeak,flat,824.0,Frequency (Hz),observed
-Fpeak,flat,889.0,Frequency (Hz),observed
-Fpeak,flat,1253.0,Frequency (Hz),observed
-Fpeak,flat,237.0,Frequency (Hz),observed
-Fpeak,flat,755.0,Frequency (Hz),observed
-Fpeak,flat,918.0,Frequency (Hz),observed
-Fpeak,flat,938.0,Frequency (Hz),observed
-Fpeak,flat,865.0,Frequency (Hz),observed
-Fpeak,flat,492.0,Frequency (Hz),observed
-Fpeak,flat,1054.0,Frequency (Hz),observed
-Fpeak,flat,979.0,Frequency (Hz),observed
-Fpeak,flat,1062.0,Frequency (Hz),observed
-Fpeak,flat,231.0,Frequency (Hz),observed
-Fpeak,flat,1094.0,Frequency (Hz),observed
-Fpeak,flat,902.0,Frequency (Hz),observed
-Fpeak,flat,1048.0,Frequency (Hz),observed
-Fpeak,mod,285.0,Frequency (Hz),observed
-Fpeak,mod,931.0,Frequency (Hz),observed
-Fpeak,mod,886.0,Frequency (Hz),observed
-Fpeak,mod,290.0,Frequency (Hz),observed
-Fpeak,mod,796.0,Frequency (Hz),observed
-Fpeak,mod,836.0,Frequency (Hz),observed
-Fpeak,mod,892.0,Frequency (Hz),observed
-Fpeak,mod,943.0,Frequency (Hz),observed
-Fpeak,mod,310.0,Frequency (Hz),observed
-Fpeak,mod,284.0,Frequency (Hz),observed
-Fpeak,mod,278.0,Frequency (Hz),observed
-Fpeak,mod,895.0,Frequency (Hz),observed
-Fpeak,mod,254.0,Frequency (Hz),observed
-Fpeak,mod,792.0,Frequency (Hz),observed
-Fpeak,mod,1271.0,Frequency (Hz),observed
-Fpeak,mod,285.0,Frequency (Hz),observed
-Fpeak,mod,859.0,Frequency (Hz),observed
-Fpeak,mod,826.0,Frequency (Hz),observed
-Fpeak,mod,238.0,Frequency (Hz),observed
-Fpeak,mod,285.0,Frequency (Hz),observed
-Fpeak,mod,928.0,Frequency (Hz),observed
-Fpeak,mod,902.0,Frequency (Hz),observed
-Fpeak,mod,963.0,Frequency (Hz),observed
-Fpeak,mod,782.0,Frequency (Hz),observed
-Fpeak,mod,927.0,Frequency (Hz),observed
-Fpeak,mod,840.0,Frequency (Hz),observed
-Fpeak,mod,875.0,Frequency (Hz),observed
-Fpeak,mod,814.0,Frequency (Hz),observed
-Fpeak,mod,275.0,Frequency (Hz),observed
-Fpeak,mod,287.0,Frequency (Hz),observed
-Fpeak,mod,270.0,Frequency (Hz),observed
-Fpeak,mod,251.0,Frequency (Hz),observed
-Fpeak,mod,887.0,Frequency (Hz),observed
-Fpeak,mod,260.0,Frequency (Hz),observed
-Fpeak,mod,292.0,Frequency (Hz),observed
-Fpeak,mod,952.0,Frequency (Hz),observed
-Fpeak,mod,972.0,Frequency (Hz),observed
-Fpeak,mod,966.0,Frequency (Hz),observed
-Fpeak,mod,896.0,Frequency (Hz),observed
-Fpeak,mod,921.0,Frequency (Hz),observed
-Fpeak,tv,1215.0,Frequency (Hz),observed
-Fpeak,tv,281.0,Frequency (Hz),observed
-Fpeak,tv,845.0,Frequency (Hz),observed
-Fpeak,tv,272.0,Frequency (Hz),observed
-Fpeak,tv,839.0,Frequency (Hz),observed
-Fpeak,tv,793.0,Frequency (Hz),observed
-Fpeak,tv,993.0,Frequency (Hz),observed
-Fpeak,tv,944.0,Frequency (Hz),observed
-Fpeak,tv,301.0,Frequency (Hz),observed
-Fpeak,tv,890.0,Frequency (Hz),observed
-Fpeak,tv,243.0,Frequency (Hz),observed
-Fpeak,tv,820.0,Frequency (Hz),observed
-Fpeak,tv,776.0,Frequency (Hz),observed
-Fpeak,tv,927.0,Frequency (Hz),observed
-Fpeak,tv,205.0,Frequency (Hz),observed
-Fpeak,tv,908.0,Frequency (Hz),observed
-Fpeak,tv,972.0,Frequency (Hz),observed
-Fpeak,tv,895.0,Frequency (Hz),observed
-Fpeak,tv,955.0,Frequency (Hz),observed
-Fpeak,tv,451.0,Frequency (Hz),observed
-Fpeak,tv,871.0,Frequency (Hz),observed
-Fpeak,tv,257.0,Frequency (Hz),observed
-Fpeak,tv,301.0,Frequency (Hz),observed
-Fpeak,tv,276.0,Frequency (Hz),observed
-Duration,flat,0.224799999999988,Seconds (s),observed
-Duration,flat,0.288200000000018,Seconds (s),observed
-Duration,flat,0.214499999999987,Seconds (s),observed
-Duration,flat,0.373300000000029,Seconds (s),observed
-Duration,flat,0.319600000000001,Seconds (s),observed
-Duration,flat,0.3292,Seconds (s),observed
-Duration,flat,0.414999999999999,Seconds (s),observed
-Duration,flat,0.426999999999992,Seconds (s),observed
-Duration,flat,0.349600000000009,Seconds (s),observed
-Duration,flat,0.389999999999986,Seconds (s),observed
-Duration,flat,0.361000000000018,Seconds (s),observed
-Duration,flat,0.375900000000001,Seconds (s),observed
-Duration,flat,0.388400000000019,Seconds (s),observed
-Duration,flat,0.3915,Seconds (s),observed
-Duration,flat,0.2684,Seconds (s),observed
-Duration,flat,0.325400000000002,Seconds (s),observed
-Duration,flat,0.225899999999996,Seconds (s),observed
-Duration,flat,0.1907,Seconds (s),observed
-Duration,flat,0.2913,Seconds (s),observed
-Duration,flat,0.530000000000001,Seconds (s),observed
-Duration,flat,0.518500000000003,Seconds (s),observed
-Duration,flat,0.484999999999999,Seconds (s),observed
-Duration,flat,0.448000000000008,Seconds (s),observed
-Duration,flat,0.285500000000013,Seconds (s),observed
-Duration,flat,0.278700000000015,Seconds (s),observed
-Duration,flat,0.431000000000012,Seconds (s),observed
-Duration,flat,0.411500000000046,Seconds (s),observed
-Duration,flat,0.516499999999979,Seconds (s),observed
-Duration,flat,0.433000000000007,Seconds (s),observed
-Duration,flat,0.423400000000015,Seconds (s),observed
-Duration,flat,0.332000000000001,Seconds (s),observed
-Duration,flat,0.413200000000003,Seconds (s),observed
-Duration,flat,0.330500000000001,Seconds (s),observed
-Duration,flat,0.3492,Seconds (s),observed
-Duration,flat,0.4815,Seconds (s),observed
-Duration,flat,0.352600000000002,Seconds (s),observed
-Duration,flat,0.273300000000006,Seconds (s),observed
-Duration,flat,0.301200000000009,Seconds (s),observed
-Duration,flat,0.471900000000005,Seconds (s),observed
-Duration,flat,0.343199999999996,Seconds (s),observed
-Duration,flat,0.495699999999999,Seconds (s),observed
-Duration,flat,0.445000000000022,Seconds (s),observed
-Duration,flat,0.471199999999996,Seconds (s),observed
-Duration,flat,0.335799999999999,Seconds (s),observed
-Duration,mod,0.427,Seconds (s),observed
-Duration,mod,0.394000000000002,Seconds (s),observed
-Duration,mod,0.355499999999999,Seconds (s),observed
-Duration,mod,0.544,Seconds (s),observed
-Duration,mod,0.322700000000001,Seconds (s),observed
-Duration,mod,0.387000000000004,Seconds (s),observed
-Duration,mod,0.391199999999998,Seconds (s),observed
-Duration,mod,0.317000000000007,Seconds (s),observed
-Duration,mod,0.503000000000014,Seconds (s),observed
-Duration,mod,0.436499999999995,Seconds (s),observed
-Duration,mod,0.375800000000005,Seconds (s),observed
-Duration,mod,0.460499999999996,Seconds (s),observed
-Duration,mod,0.449699999999993,Seconds (s),observed
-Duration,mod,0.507100000000008,Seconds (s),observed
-Duration,mod,0.578400000000002,Seconds (s),observed
-Duration,mod,0.351900000000001,Seconds (s),observed
-Duration,mod,0.455399999999997,Seconds (s),observed
-Duration,mod,0.442800000000005,Seconds (s),observed
-Duration,mod,0.4255,Seconds (s),observed
-Duration,mod,0.413299999999992,Seconds (s),observed
-Duration,mod,0.311000000000007,Seconds (s),observed
-Duration,mod,0.444299999999998,Seconds (s),observed
-Duration,mod,0.339799999999997,Seconds (s),observed
-Duration,mod,0.528500000000001,Seconds (s),observed
-Duration,mod,0.357200000000006,Seconds (s),observed
-Duration,mod,0.357200000000006,Seconds (s),observed
-Duration,mod,0.274299999999982,Seconds (s),observed
-Duration,mod,0.382600000000004,Seconds (s),observed
-Duration,mod,0.302999999999999,Seconds (s),observed
-Duration,mod,0.439799999999998,Seconds (s),observed
-Duration,mod,0.429200000000002,Seconds (s),observed
-Duration,mod,0.464500000000001,Seconds (s),observed
-Duration,mod,0.3596,Seconds (s),observed
-Duration,mod,0.481600000000014,Seconds (s),observed
-Duration,mod,0.393699999999995,Seconds (s),observed
-Duration,mod,0.306200000000004,Seconds (s),observed
-Duration,mod,0.318100000000001,Seconds (s),observed
-Duration,mod,0.183499999999981,Seconds (s),observed
-Duration,mod,0.31110000000001,Seconds (s),observed
-Duration,mod,0.398099999999999,Seconds (s),observed
-Duration,tv,0.284099999999995,Seconds (s),observed
-Duration,tv,0.538400000000024,Seconds (s),observed
-Duration,tv,0.640700000000002,Seconds (s),observed
-Duration,tv,0.650599999999997,Seconds (s),observed
-Duration,tv,0.614800000000002,Seconds (s),observed
-Duration,tv,0.388000000000005,Seconds (s),observed
-Duration,tv,0.455600000000004,Seconds (s),observed
-Duration,tv,0.461500000000001,Seconds (s),observed
-Duration,tv,0.343799999999995,Seconds (s),observed
-Duration,tv,0.463499999999954,Seconds (s),observed
-Duration,tv,0.290700000000015,Seconds (s),observed
-Duration,tv,0.378500000000031,Seconds (s),observed
-Duration,tv,0.429099999999977,Seconds (s),observed
-Duration,tv,0.584499999999998,Seconds (s),observed
-Duration,tv,0.356999999999999,Seconds (s),observed
-Duration,tv,0.301999999999992,Seconds (s),observed
-Duration,tv,0.314099999999996,Seconds (s),observed
-Duration,tv,0.393699999999995,Seconds (s),observed
-Duration,tv,0.377499999999998,Seconds (s),observed
-Duration,tv,0.342799999999997,Seconds (s),observed
-Duration,tv,0.407199999999996,Seconds (s),observed
-Duration,tv,0.376800000000003,Seconds (s),observed
-Duration,tv,0.211000000000006,Seconds (s),observed
-Duration,tv,0.346400000000003,Seconds (s),observed
-PulseRate,flat,,Pulses/s,unmeasured
-PulseRate,mod,27.994,Pulses/s,observed
-PulseRate,mod,36.364,Pulses/s,observed
-PulseRate,mod,50.633,Pulses/s,observed
-PulseRate,mod,33.52,Pulses/s,observed
-PulseRate,mod,47.841,Pulses/s,observed
-PulseRate,mod,45.455,Pulses/s,observed
-PulseRate,mod,52.817,Pulses/s,observed
-PulseRate,mod,36.599,Pulses/s,observed
-PulseRate,mod,38.369,Pulses/s,observed
-PulseRate,mod,28.722,Pulses/s,observed
-PulseRate,mod,7.268,Pulses/s,observed
-PulseRate,mod,10.394,Pulses/s,observed
-PulseRate,mod,16.748,Pulses/s,observed
-PulseRate,mod,26.63,Pulses/s,observed
-PulseRate,mod,22.74,Pulses/s,observed
-PulseRate,mod,24.84,Pulses/s,observed
-PulseRate,mod,24.54,Pulses/s,observed
-PulseRate,mod,16.33,Pulses/s,observed
-PulseRate,mod,33.48,Pulses/s,observed
-PulseRate,mod,32.389,Pulses/s,observed
-PulseRate,mod,41.008,Pulses/s,observed
-PulseRate,mod,32.034,Pulses/s,observed
-PulseRate,mod,24.399,Pulses/s,observed
-PulseRate,mod,21.739,Pulses/s,observed
-PulseRate,mod,31.924,Pulses/s,observed
-PulseRate,mod,33.835,Pulses/s,observed
-PulseRate,mod,21.314,Pulses/s,observed
-PulseRate,mod,21.719,Pulses/s,observed
-PulseRate,mod,15.025,Pulses/s,observed
-PulseRate,mod,7.864,Pulses/s,observed
-PulseRate,mod,22.934,Pulses/s,observed
-PulseRate,mod,18.339,Pulses/s,observed
-PulseRate,mod,31.056,Pulses/s,observed
-PulseRate,mod,46.753,Pulses/s,observed
-PulseRate,tv,29.95,Pulses/s,observed
-PulseRate,tv,37.383,Pulses/s,observed
-PulseRate,tv,31.943,Pulses/s,observed
-PulseRate,tv,31.579,Pulses/s,observed
-PulseRate,tv,30.303,Pulses/s,observed
-PulseRate,tv,60.0,Pulses/s,observed
-PulseRate,tv,39.056,Pulses/s,observed
-PulseRate,tv,27.485,Pulses/s,observed
-PulseRate,tv,26.529,Pulses/s,observed
-PulseRate,tv,21.726,Pulses/s,observed
-PulseRate,tv,28.504,Pulses/s,observed
-PulseRate,tv,27.366,Pulses/s,observed
-PulseRate,tv,34.562,Pulses/s,observed
-PulseRate,tv,21.112,Pulses/s,observed
-PulseRate,tv,34.549,Pulses/s,observed
-PulseRate,tv,45.877,Pulses/s,observed
-PulseRate,tv,33.827,Pulses/s,observed
-PulseRate,tv,17.587,Pulses/s,observed
-PulseRate,tv,30.565,Pulses/s,observed
-PulseRate,tv,41.036,Pulses/s,observed
+Q25,flat,647,Hz,observed
+Q25,flat,498,Hz,observed
+Q25,flat,474,Hz,observed
+Q25,flat,336,Hz,observed
+Q25,flat,363,Hz,observed
+Q25,flat,550,Hz,observed
+Q25,flat,462,Hz,observed
+Q25,flat,563,Hz,observed
+Q25,flat,868,Hz,observed
+Q25,flat,832,Hz,observed
+Q25,flat,385,Hz,observed
+Q25,flat,363,Hz,observed
+Q25,flat,619,Hz,observed
+Q25,flat,484,Hz,observed
+Q25,flat,606,Hz,observed
+Q25,flat,588,Hz,observed
+Q25,flat,615,Hz,observed
+Q25,flat,858,Hz,observed
+Q25,flat,626,Hz,observed
+Q25,flat,522,Hz,observed
+Q25,flat,484,Hz,observed
+Q25,flat,518,Hz,observed
+Q25,flat,437,Hz,observed
+Q25,flat,621,Hz,observed
+Q25,flat,609,Hz,observed
+Q25,flat,525,Hz,observed
+Q25,flat,484,Hz,observed
+Q25,flat,833,Hz,observed
+Q25,flat,580,Hz,observed
+Q25,flat,590,Hz,observed
+Q25,flat,489,Hz,observed
+Q25,flat,395,Hz,observed
+Q25,flat,708,Hz,observed
+Q25,flat,723,Hz,observed
+Q25,flat,644,Hz,observed
+Q25,flat,578,Hz,observed
+Q25,flat,492,Hz,observed
+Q25,flat,336,Hz,observed
+Q25,flat,470,Hz,observed
+Q25,flat,750,Hz,observed
+Q25,flat,372,Hz,observed
+Q25,flat,414,Hz,observed
+Q25,flat,870,Hz,observed
+Q25,flat,339,Hz,observed
+Q25,mod,644,Hz,observed
+Q25,mod,830,Hz,observed
+Q25,mod,524,Hz,observed
+Q25,mod,418,Hz,observed
+Q25,mod,509,Hz,observed
+Q25,mod,780,Hz,observed
+Q25,mod,480,Hz,observed
+Q25,mod,615,Hz,observed
+Q25,mod,498,Hz,observed
+Q25,mod,556,Hz,observed
+Q25,mod,499,Hz,observed
+Q25,mod,468,Hz,observed
+Q25,mod,546,Hz,observed
+Q25,mod,549,Hz,observed
+Q25,mod,815,Hz,observed
+Q25,mod,843,Hz,observed
+Q25,mod,503,Hz,observed
+Q25,mod,534,Hz,observed
+Q25,mod,461,Hz,observed
+Q25,mod,561,Hz,observed
+Q25,mod,621,Hz,observed
+Q25,mod,604,Hz,observed
+Q25,mod,375,Hz,observed
+Q25,mod,527,Hz,observed
+Q25,mod,774,Hz,observed
+Q25,mod,480,Hz,observed
+Q25,mod,495,Hz,observed
+Q25,mod,468,Hz,observed
+Q25,mod,515,Hz,observed
+Q25,mod,546,Hz,observed
+Q25,mod,432,Hz,observed
+Q25,mod,470,Hz,observed
+Q25,mod,468,Hz,observed
+Q25,mod,341,Hz,observed
+Q25,mod,333,Hz,observed
+Q25,mod,439,Hz,observed
+Q25,mod,410,Hz,observed
+Q25,mod,445,Hz,observed
+Q25,mod,395,Hz,observed
+Q25,mod,458,Hz,observed
+Q25,tv,583,Hz,observed
+Q25,tv,537,Hz,observed
+Q25,tv,632,Hz,observed
+Q25,tv,572,Hz,observed
+Q25,tv,432,Hz,observed
+Q25,tv,629,Hz,observed
+Q25,tv,618,Hz,observed
+Q25,tv,445,Hz,observed
+Q25,tv,544,Hz,observed
+Q25,tv,771,Hz,observed
+Q25,tv,468,Hz,observed
+Q25,tv,600,Hz,observed
+Q25,tv,524,Hz,observed
+Q25,tv,909,Hz,observed
+Q25,tv,357,Hz,observed
+Q25,tv,445,Hz,observed
+Q25,tv,357,Hz,observed
+Q25,tv,410,Hz,observed
+Q25,tv,385,Hz,observed
+Q25,tv,452,Hz,observed
+Q25,tv,522,Hz,observed
+Q25,tv,322,Hz,observed
+Q25,tv,398,Hz,observed
+Q25,tv,345,Hz,observed
+Q50,flat,960,Hz,observed
+Q50,flat,960,Hz,observed
+Q50,flat,928,Hz,observed
+Q50,flat,716,Hz,observed
+Q50,flat,785,Hz,observed
+Q50,flat,826,Hz,observed
+Q50,flat,817,Hz,observed
+Q50,flat,840,Hz,observed
+Q50,flat,1091,Hz,observed
+Q50,flat,933,Hz,observed
+Q50,flat,936,Hz,observed
+Q50,flat,890,Hz,observed
+Q50,flat,928,Hz,observed
+Q50,flat,892,Hz,observed
+Q50,flat,902,Hz,observed
+Q50,flat,884,Hz,observed
+Q50,flat,914,Hz,observed
+Q50,flat,905,Hz,observed
+Q50,flat,934,Hz,observed
+Q50,flat,777,Hz,observed
+Q50,flat,975,Hz,observed
+Q50,flat,963,Hz,observed
+Q50,flat,994,Hz,observed
+Q50,flat,937,Hz,observed
+Q50,flat,911,Hz,observed
+Q50,flat,786,Hz,observed
+Q50,flat,925,Hz,observed
+Q50,flat,1107,Hz,observed
+Q50,flat,856,Hz,observed
+Q50,flat,877,Hz,observed
+Q50,flat,1004,Hz,observed
+Q50,flat,937,Hz,observed
+Q50,flat,987,Hz,observed
+Q50,flat,916,Hz,observed
+Q50,flat,924,Hz,observed
+Q50,flat,865,Hz,observed
+Q50,flat,752,Hz,observed
+Q50,flat,533,Hz,observed
+Q50,flat,751,Hz,observed
+Q50,flat,1035,Hz,observed
+Q50,flat,793,Hz,observed
+Q50,flat,824,Hz,observed
+Q50,flat,903,Hz,observed
+Q50,flat,761,Hz,observed
+Q50,mod,959,Hz,observed
+Q50,mod,912,Hz,observed
+Q50,mod,892,Hz,observed
+Q50,mod,900,Hz,observed
+Q50,mod,782,Hz,observed
+Q50,mod,839,Hz,observed
+Q50,mod,859,Hz,observed
+Q50,mod,931,Hz,observed
+Q50,mod,900,Hz,observed
+Q50,mod,843,Hz,observed
+Q50,mod,834,Hz,observed
+Q50,mod,881,Hz,observed
+Q50,mod,804,Hz,observed
+Q50,mod,805,Hz,observed
+Q50,mod,1025,Hz,observed
+Q50,mod,1086,Hz,observed
+Q50,mod,795,Hz,observed
+Q50,mod,824,Hz,observed
+Q50,mod,738,Hz,observed
+Q50,mod,884,Hz,observed
+Q50,mod,928,Hz,observed
+Q50,mod,899,Hz,observed
+Q50,mod,899,Hz,observed
+Q50,mod,788,Hz,observed
+Q50,mod,943,Hz,observed
+Q50,mod,840,Hz,observed
+Q50,mod,840,Hz,observed
+Q50,mod,854,Hz,observed
+Q50,mod,823,Hz,observed
+Q50,mod,848,Hz,observed
+Q50,mod,817,Hz,observed
+Q50,mod,757,Hz,observed
+Q50,mod,881,Hz,observed
+Q50,mod,796,Hz,observed
+Q50,mod,770,Hz,observed
+Q50,mod,875,Hz,observed
+Q50,mod,902,Hz,observed
+Q50,mod,934,Hz,observed
+Q50,mod,870,Hz,observed
+Q50,mod,870,Hz,observed
+Q50,tv,943,Hz,observed
+Q50,tv,840,Hz,observed
+Q50,tv,916,Hz,observed
+Q50,tv,877,Hz,observed
+Q50,tv,839,Hz,observed
+Q50,tv,854,Hz,observed
+Q50,tv,956,Hz,observed
+Q50,tv,899,Hz,observed
+Q50,tv,843,Hz,observed
+Q50,tv,889,Hz,observed
+Q50,tv,744,Hz,observed
+Q50,tv,900,Hz,observed
+Q50,tv,770,Hz,observed
+Q50,tv,1013,Hz,observed
+Q50,tv,837,Hz,observed
+Q50,tv,840,Hz,observed
+Q50,tv,875,Hz,observed
+Q50,tv,839,Hz,observed
+Q50,tv,717,Hz,observed
+Q50,tv,846,Hz,observed
+Q50,tv,864,Hz,observed
+Q50,tv,751,Hz,observed
+Q50,tv,656,Hz,observed
+Q50,tv,796,Hz,observed
+Q75,flat,1007,Hz,observed
+Q75,flat,1113,Hz,observed
+Q75,flat,1148,Hz,observed
+Q75,flat,958,Hz,observed
+Q75,flat,870,Hz,observed
+Q75,flat,834,Hz,observed
+Q75,flat,851,Hz,observed
+Q75,flat,1110,Hz,observed
+Q75,flat,1229,Hz,observed
+Q75,flat,1242,Hz,observed
+Q75,flat,949,Hz,observed
+Q75,flat,936,Hz,observed
+Q75,flat,959,Hz,observed
+Q75,flat,1003,Hz,observed
+Q75,flat,1195,Hz,observed
+Q75,flat,1171,Hz,observed
+Q75,flat,1207,Hz,observed
+Q75,flat,1198,Hz,observed
+Q75,flat,1224,Hz,observed
+Q75,flat,1019,Hz,observed
+Q75,flat,1294,Hz,observed
+Q75,flat,1277,Hz,observed
+Q75,flat,1318,Hz,observed
+Q75,flat,1215,Hz,observed
+Q75,flat,955,Hz,observed
+Q75,flat,1037,Hz,observed
+Q75,flat,974,Hz,observed
+Q75,flat,1139,Hz,observed
+Q75,flat,1135,Hz,observed
+Q75,flat,1098,Hz,observed
+Q75,flat,1256,Hz,observed
+Q75,flat,1187,Hz,observed
+Q75,flat,1248,Hz,observed
+Q75,flat,1054,Hz,observed
+Q75,flat,969,Hz,observed
+Q75,flat,969,Hz,observed
+Q75,flat,990,Hz,observed
+Q75,flat,1054,Hz,observed
+Q75,flat,996,Hz,observed
+Q75,flat,1067,Hz,observed
+Q75,flat,1125,Hz,observed
+Q75,flat,1100,Hz,observed
+Q75,flat,1173,Hz,observed
+Q75,flat,1048,Hz,observed
+Q75,mod,1199,Hz,observed
+Q75,mod,1149,Hz,observed
+Q75,mod,1101,Hz,observed
+Q75,mod,1187,Hz,observed
+Q75,mod,1007,Hz,observed
+Q75,mod,1094,Hz,observed
+Q75,mod,1034,Hz,observed
+Q75,mod,1101,Hz,observed
+Q75,mod,1064,Hz,observed
+Q75,mod,1056,Hz,observed
+Q75,mod,1037,Hz,observed
+Q75,mod,1149,Hz,observed
+Q75,mod,1067,Hz,observed
+Q75,mod,1062,Hz,observed
+Q75,mod,1274,Hz,observed
+Q75,mod,1231,Hz,observed
+Q75,mod,978,Hz,observed
+Q75,mod,1015,Hz,observed
+Q75,mod,949,Hz,observed
+Q75,mod,1157,Hz,observed
+Q75,mod,1189,Hz,observed
+Q75,mod,1157,Hz,observed
+Q75,mod,1160,Hz,observed
+Q75,mod,927,Hz,observed
+Q75,mod,1224,Hz,observed
+Q75,mod,966,Hz,observed
+Q75,mod,1107,Hz,observed
+Q75,mod,1136,Hz,observed
+Q75,mod,1101,Hz,observed
+Q75,mod,1116,Hz,observed
+Q75,mod,1133,Hz,observed
+Q75,mod,1004,Hz,observed
+Q75,mod,1158,Hz,observed
+Q75,mod,1064,Hz,observed
+Q75,mod,941,Hz,observed
+Q75,mod,1019,Hz,observed
+Q75,mod,1075,Hz,observed
+Q75,mod,987,Hz,observed
+Q75,mod,1139,Hz,observed
+Q75,mod,1044,Hz,observed
+Q75,tv,1218,Hz,observed
+Q75,tv,966,Hz,observed
+Q75,tv,1089,Hz,observed
+Q75,tv,1085,Hz,observed
+Q75,tv,975,Hz,observed
+Q75,tv,1034,Hz,observed
+Q75,tv,1111,Hz,observed
+Q75,tv,1198,Hz,observed
+Q75,tv,1031,Hz,observed
+Q75,tv,1113,Hz,observed
+Q75,tv,925,Hz,observed
+Q75,tv,1127,Hz,observed
+Q75,tv,1019,Hz,observed
+Q75,tv,1299,Hz,observed
+Q75,tv,1101,Hz,observed
+Q75,tv,1081,Hz,observed
+Q75,tv,1142,Hz,observed
+Q75,tv,1116,Hz,observed
+Q75,tv,955,Hz,observed
+Q75,tv,1045,Hz,observed
+Q75,tv,949,Hz,observed
+Q75,tv,1170,Hz,observed
+Q75,tv,1016,Hz,observed
+Q75,tv,1037,Hz,observed

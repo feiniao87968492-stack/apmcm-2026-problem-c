@@ -4,9 +4,12 @@ Each stem identifies a PNG figure, the plotted CSV and a same-stem metadata JSON
 
 | Figure | Stem | Evidence |
 |---|---|---|
-| 1A | core_figure1 | Observed spectral quartiles, peak frequency, duration and pulse rate in original units |
-| 1B | core_figure1_fundamentals | Observed first and second fundamentals in Hz |
-| 1C | core_figure1_diagnostics | Grouped holdout confusion and held-out permutation importance |
+| 1A | core_figure1_duration | Observed call duration in seconds |
+| 1B | core_figure1_peak | Observed peak frequency in Hz |
+| 1C | core_figure1_pulse | Observed pulse rate in pulses/s |
+| 1D | core_figure1 | Observed Q25, Q50 and Q75 in Hz |
+| 1E | core_figure1_fundamentals | Observed first and second fundamentals in Hz |
+| 1F | core_figure1_diagnostics | Grouped holdout confusion and held-out permutation importance |
 | 2 | core_q2_propagation | Partially pooled calibration curves and fidelity thresholds |
 | 3 | core_figure3 | Observable response timing and factorized planning risk |
 | 4 | mechanistic_ranges | Acoustic and timely-response radii across weather and noise scenarios |

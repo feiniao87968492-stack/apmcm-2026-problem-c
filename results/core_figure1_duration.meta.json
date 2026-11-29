@@ -1,0 +1,23 @@
+{
+  "data": "core_figure1_duration.csv",
+  "source": "Data01",
+  "dpi": 300,
+  "palette": {
+    "Flat": "#ecb66b",
+    "Modulated": "#7cc0ce",
+    "Two-voice": "#ec8e5a"
+  },
+  "features": [
+    "Duration"
+  ],
+  "unit": "s",
+  "orientation": "horizontal",
+  "call_order": [
+    "flat",
+    "mod",
+    "tv"
+  ],
+  "box": "Median and interquartile range",
+  "whiskers": "Minimum and maximum",
+  "missing": "NA marks a class with no observed values"
+}

@@ -178,57 +178,56 @@ def held_out_importance(predictors, feature_names, fits, actual, decisions, clas
 def plot_distributions(frame, classes, output):
     import json
     import matplotlib.pyplot as plt
-    from matplotlib.patches import Patch
 
     colors = ("#ecb66b", "#7cc0ce", "#ec8e5a")
     names = ("Flat", "Modulated", "Two-voice")
-    series = (
-        ("core_figure1", (
-            (("Q25", "Q50", "Q75", "Fpeak"), ("Q25", "Q50", "Q75", "Peak"), "Frequency (Hz)"),
-            (("Duration",), ("Call duration",), "Seconds (s)"),
-            (("PulseRate",), ("Pulse rate",), "Pulses/s"),
-        ), (8.8, 3.55), (2.5, 1, 1)),
-        ("core_figure1_fundamentals", (
-            (("F01", "F02"), ("First fundamental", "Second fundamental"), "Frequency (Hz)"),
-        ), (6.1, 3.35), (1,)),
+    figures = (
+        ("core_figure1_duration", ("Duration",), "Duration (s)"),
+        ("core_figure1_peak", ("Fpeak",), "Peak frequency (Hz)"),
+        ("core_figure1_pulse", ("PulseRate",), "Pulse rate (pulses/s)"),
+        ("core_figure1", ("Q25", "Q50", "Q75"), "Spectral quartiles (Hz)"),
+        ("core_figure1_fundamentals", ("F01", "F02"), "Fundamental frequency (Hz)"),
     )
-    for stem, panels, size, widths in series:
-        fig, axes = plt.subplots(1, len(panels), figsize=size, squeeze=False,
-                                 layout="constrained", gridspec_kw={"width_ratios": widths})
-        rows = []
-        for ax, (features, labels, unit) in zip(axes[0], panels):
-            for i, feature in enumerate(features):
-                for j, (call, color) in enumerate(zip(classes, colors)):
-                    values = frame.loc[frame.CallType.eq(call), feature].dropna().to_numpy()
-                    x = i + .25 * (j - 1)
-                    if len(values):
-                        ax.boxplot(values, positions=[x], widths=.19, whis=(0, 100),
-                                   patch_artist=True, manage_ticks=False,
-                                   boxprops={"facecolor": color, "edgecolor": "#333333"},
-                                   medianprops={"color": "#222222", "linewidth": 1.25})
-                        rows.extend(dict(feature=feature, call=call, value=value,
-                                         unit=unit, status="observed") for value in values)
-                    else:
-                        ax.text(x, -.05, "NA", transform=ax.get_xaxis_transform(),
-                                ha="center", va="top", color="#333333", fontsize=7)
-                        rows.append(dict(feature=feature, call=call, value=None,
-                                         unit=unit, status="unmeasured"))
-            ax.set(xticks=range(len(features)), xticklabels=labels, ylabel=unit,
-                   xlim=(-.53, len(features)-.47), facecolor="white")
-            ax.tick_params(axis="x", length=0, pad=17)
-            ax.spines[["top", "right"]].set_visible(False)
-            ax.grid(axis="y", color="#e7e7e7", linewidth=.7)
-            ax.set_axisbelow(True)
-        axes[0, 0].legend(handles=[Patch(facecolor=c, edgecolor="#555555", label=n)
-                                   for c, n in zip(colors, names)],
-                          loc="lower left", bbox_to_anchor=(0, 1.01),
-                          ncols=3, fontsize=8, frameon=False, borderaxespad=0)
+    for stem, features, label in figures:
+        fig, ax = plt.subplots(figsize=(5.7, .85 + .42*len(features)*3), layout="constrained")
+        rows, positions, ticks, tick_colors = [], [], [], []
+        unit = label.rsplit(" (", 1)[1][:-1]
+        for i, feature in enumerate(features):
+            if i:
+                ax.axhline(4*i-1, color="#dddddd", linewidth=.7)
+            for j, (call, name, color) in enumerate(zip(classes, names, colors)):
+                y = 4*i + j
+                positions.append(y)
+                ticks.append(f"{feature}  {name}" if len(features) > 1 else name)
+                tick_colors.append(color)
+                values = frame.loc[frame.CallType.eq(call), feature].dropna().to_numpy()
+                if len(values):
+                    ax.boxplot(values, positions=[y], orientation="horizontal", widths=.55,
+                               whis=(0, 100), patch_artist=True, manage_ticks=False,
+                               boxprops={"facecolor": color, "edgecolor": "#333333"},
+                               medianprops={"color": "#222222", "linewidth": 1.25})
+                    rows.extend(dict(feature=feature, call=call, value=value,
+                                     unit=unit, status="observed") for value in values)
+                else:
+                    ax.text(.025, y, "NA", transform=ax.get_yaxis_transform(),
+                            va="center", color="#333333")
+                    rows.append(dict(feature=feature, call=call, value=None,
+                                     unit=unit, status="unmeasured"))
+        ax.set(xlabel=label, yticks=positions, yticklabels=ticks,
+               ylim=(positions[-1]+.65, -.65), facecolor="white")
+        for tick, color in zip(ax.yaxis.get_major_ticks(), tick_colors):
+            tick.tick1line.set_markeredgecolor(color)
+            tick.tick1line.set_markersize(5)
+            tick.tick1line.set_markeredgewidth(3)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="x", color="#e7e7e7", linewidth=.7)
+        ax.set_axisbelow(True)
         fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
         plt.close(fig)
         pd.DataFrame(rows).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
         (output / f"{stem}.meta.json").write_text(json.dumps(
             dict(data=f"{stem}.csv", source="Data01", dpi=300, palette=dict(zip(names, colors)),
-                 panels=[dict(features=features, unit=unit) for features, _, unit in panels],
+                 features=features, unit=unit, orientation="horizontal", call_order=list(classes),
                  box="Median and interquartile range", whiskers="Minimum and maximum",
                  missing="NA marks a class with no observed values"), indent=2) + "\n",
             encoding="utf-8", newline="\n")

@@ -7,14 +7,16 @@
     "Modulated": "#7cc0ce",
     "Two-voice": "#ec8e5a"
   },
-  "panels": [
-    {
-      "features": [
-        "F01",
-        "F02"
-      ],
-      "unit": "Frequency (Hz)"
-    }
+  "features": [
+    "F01",
+    "F02"
+  ],
+  "unit": "Hz",
+  "orientation": "horizontal",
+  "call_order": [
+    "flat",
+    "mod",
+    "tv"
   ],
   "box": "Median and interquartile range",
   "whiskers": "Minimum and maximum",

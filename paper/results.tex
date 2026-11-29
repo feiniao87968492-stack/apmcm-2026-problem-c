@@ -18,19 +18,35 @@ Table 1. Pooled recording-group holdout scores.
 \end{center}
 The selected balanced physical forest gains 0.189 macro F1 (paired 95\% interval 0.068--0.310). Two-voice precision is 13/34, compared with 2/8 for logistic. Summed Brier is 0.588, below the training-prevalence value of 0.664. F02 is present for the 24 two-voice recordings alone, and pulse rate is absent from all 44 flat recordings. Both fields are excluded from prediction. Shuffling the normalized peak position gives the largest mean held-out macro F1 reduction (0.069), followed by the log first fundamental (0.048) and the log peak-to-fundamental ratio (0.042). These quantities describe dependence of the fitted decisions on the observed feature coordinates. Frequency measures also motivate the Q2 absorption comparison. \coreevidence{docs/core-q1.md}{Classification evidence}.
 
-\begin{center}\begin{minipage}{.98\linewidth}\centering
+\begin{center}
+\begin{minipage}[t]{.48\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_duration.png}\\
+{\small Figure 1A. Call duration.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_peak.png}\\
+{\small Figure 1B. Peak frequency.}
+\end{minipage}
+
+\begin{minipage}{.58\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_pulse.png}\\
+{\small Figure 1C. Pulse rate. NA marks unmeasured flat calls.}
+\end{minipage}
+
+\begin{minipage}{.76\linewidth}\centering
 \includegraphics[width=\linewidth]{core_figure1.png}\\
-{\small Figure 1A. Spectral quartiles and peak frequency share a frequency axis. Duration and pulse rate have separate axes in their original units. Boxes show medians and interquartile ranges, and whiskers span the observed minima and maxima. NA marks unmeasured flat-call pulse rates.}
-\end{minipage}\end{center}
+{\small Figure 1D. Spectral quartiles on a common frequency axis. In Figures 1A--1E, boxes show medians and interquartile ranges. Whiskers span observed minima and maxima.}
+\end{minipage}
+\end{center}
 
 \begin{center}\begin{minipage}{.76\linewidth}\centering
 \includegraphics[width=\linewidth]{core_figure1_fundamentals.png}\\
-{\small Figure 1B. First and second fundamentals on a common frequency axis. Second fundamental was recorded only for two-voice calls. NA marks the unmeasured classes.}
+{\small Figure 1E. First (F01) and second (F02) fundamentals on a common frequency axis. F02 was recorded only for two-voice calls.}
 \end{minipage}\end{center}
 
 \begin{center}\begin{minipage}{.94\linewidth}\centering
 \includegraphics[width=\linewidth]{core_figure1_diagnostics.png}\\
-{\small Figure 1C. Held-out decisions from the balanced physical forest and mean decrease in pooled macro F1 after shuffling each predictor within held-out folds. Whiskers show one standard deviation over 40 shuffles.}
+{\small Figure 1F. Held-out decisions from the balanced physical forest and mean decrease in pooled macro F1 after shuffling each predictor within held-out folds. Whiskers show one standard deviation over 40 shuffles.}
 \end{minipage}\end{center}
 }
 

@@ -7,28 +7,17 @@
     "Modulated": "#7cc0ce",
     "Two-voice": "#ec8e5a"
   },
-  "panels": [
-    {
-      "features": [
-        "Q25",
-        "Q50",
-        "Q75",
-        "Fpeak"
-      ],
-      "unit": "Frequency (Hz)"
-    },
-    {
-      "features": [
-        "Duration"
-      ],
-      "unit": "Seconds (s)"
-    },
-    {
-      "features": [
-        "PulseRate"
-      ],
-      "unit": "Pulses/s"
-    }
+  "features": [
+    "Q25",
+    "Q50",
+    "Q75"
+  ],
+  "unit": "Hz",
+  "orientation": "horizontal",
+  "call_order": [
+    "flat",
+    "mod",
+    "tv"
   ],
   "box": "Median and interquartile range",
   "whiskers": "Minimum and maximum",
