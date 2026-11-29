@@ -1,0 +1,19 @@
+{
+  "data": "core_figure1_importance.csv",
+  "model": "physical_balanced",
+  "dpi": 300,
+  "palette": {
+    "Normalized peak position": "#D1E6DD",
+    "Log first fundamental": "#96BABF",
+    "Log peak / fundamental": "#7DB5C1",
+    "Quartile skewness": "#A2D0DB",
+    "Log duration": "#E7D2A7",
+    "Log interquartile bandwidth": "#ECC087"
+  },
+  "reference": {
+    "x": 0,
+    "color": "#EFAF8C"
+  },
+  "importance": "Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
+  "importance_seed": 20261211
+}

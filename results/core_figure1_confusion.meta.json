@@ -1,0 +1,13 @@
+{
+  "data": "core_figure1_confusion.csv",
+  "model": "physical_balanced",
+  "dpi": 300,
+  "palette": {
+    "Flat": "#ecb66b",
+    "Modulated": "#7cc0ce",
+    "Two-voice": "#ec8e5a"
+  },
+  "rows": "Recorded call",
+  "columns": "Predicted call",
+  "values": "Held-out recording counts"
+}

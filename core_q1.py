@@ -252,7 +252,7 @@ def plot_decisions(frame, actual, hard, classes, selected, importance, output):
     counts = confusion_matrix(actual, hard, labels=classes)
     names = ("Flat", "Modulated", "Two-voice")
     colors = ("#ecb66b", "#7cc0ce", "#ec8e5a")
-    fig, (ax, rank) = plt.subplots(1, 2, figsize=(8.1, 2.65), layout="constrained")
+    fig, ax = plt.subplots(figsize=(3.35, 2.65), layout="constrained")
     for i, color in enumerate(colors):
         ax.imshow(counts[i:i+1], cmap=LinearSegmentedColormap.from_list(names[i], ["white", color]),
                   vmin=0, vmax=counts.max(), extent=(-.5, 2.5, i+.5, i-.5), aspect="auto")
@@ -261,23 +261,39 @@ def plot_decisions(frame, actual, hard, classes, selected, importance, output):
            xlim=(-.5, 2.5), ylim=(2.5, -.5))
     for i, j in np.ndindex(counts.shape):
         ax.text(j, i, str(counts[i, j]), ha="center", va="center", color="#222222")
-    ranked = pd.DataFrame(importance).sort_values("mean_f1_decrease")
-    rank.axvline(0, color="#a1a6ad", linewidth=.75)
-    rank.errorbar(ranked.mean_f1_decrease, range(len(ranked)), xerr=ranked.shuffle_sd,
-                  fmt="o", color="#333333", markersize=4, capsize=2)
-    rank.set(title="Feature importance", xlabel="Macro F1 decrease",
-             yticks=range(len(ranked)), yticklabels=ranked.feature)
-    for panel in (ax, rank):
-        panel.spines[["top", "right"]].set_visible(False)
-    stem = "core_figure1_diagnostics"
+    ax.spines[["top", "right"]].set_visible(False)
+    stem = "core_figure1_confusion"
     fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
     plt.close(fig)
-    rows = [dict(panel="confusion", call=classes[i], predicted=classes[j], count=counts[i, j])
+    rows = [dict(call=classes[i], predicted=classes[j], count=counts[i, j])
             for i, j in np.ndindex(counts.shape)]
-    pd.DataFrame([*rows, *importance]).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
+    pd.DataFrame(rows).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
     (output / f"{stem}.meta.json").write_text(json.dumps(
         dict(data=f"{stem}.csv", model=selected, dpi=300, palette=dict(zip(names, colors)),
-             confusion="Counts of held-out recordings by recorded and predicted class",
+             rows="Recorded call", columns="Predicted call", values="Held-out recording counts"),
+        indent=2) + "\n", encoding="utf-8", newline="\n")
+
+    ranked = (pd.DataFrame(importance).drop(columns="panel")
+              .sort_values("mean_f1_decrease", ascending=False, kind="stable"))
+    row_colors = ("#D1E6DD", "#96BABF", "#7DB5C1", "#A2D0DB", "#E7D2A7", "#ECC087")
+    zero_color = "#EFAF8C"
+    fig, rank = plt.subplots(figsize=(4.55, 2.65), layout="constrained")
+    rank.axvline(0, color=zero_color, linewidth=2.0, zorder=1)
+    for y, (row, color) in enumerate(zip(ranked.itertuples(index=False), row_colors)):
+        rank.errorbar(row.mean_f1_decrease, y, xerr=row.shuffle_sd, fmt="o",
+                      color=color, markeredgecolor="#333333", markersize=5,
+                      elinewidth=2.5, capthick=2.0, capsize=4, zorder=2)
+    rank.set(title="Feature importance", xlabel="Macro F1 decrease",
+             yticks=range(len(ranked)), yticklabels=ranked.feature)
+    rank.invert_yaxis()
+    rank.spines[["top", "right"]].set_visible(False)
+    stem = "core_figure1_importance"
+    fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
+    plt.close(fig)
+    ranked.assign(color=row_colors).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
+    (output / f"{stem}.meta.json").write_text(json.dumps(
+        dict(data=f"{stem}.csv", model=selected, dpi=300,
+             palette=dict(zip(ranked.feature, row_colors)), reference=dict(x=0, color=zero_color),
              importance="Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
              importance_seed=20261211), indent=2) + "\n", encoding="utf-8", newline="\n")
 

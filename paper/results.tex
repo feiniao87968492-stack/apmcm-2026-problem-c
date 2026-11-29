@@ -44,10 +44,16 @@ The selected balanced physical forest gains 0.189 macro F1 (paired 95\% interval
 {\small Figure 1E. First (F01) and second (F02) fundamentals on a common frequency axis. NA marks unmeasured F02 values for flat and modulated calls.}
 \end{minipage}\end{center}
 
-\begin{center}\begin{minipage}{.94\linewidth}\centering
-\includegraphics[width=\linewidth]{core_figure1_diagnostics.png}\\
-{\small Figure 1F. Held-out decisions from the balanced physical forest and mean decrease in pooled macro F1 after shuffling each predictor within held-out folds. Whiskers show one standard deviation over 40 shuffles.}
-\end{minipage}\end{center}
+\begin{center}
+\begin{minipage}[t]{.40\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_confusion.png}\\
+{\small Figure 1F. Held-out confusion matrix for the balanced physical forest.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.57\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_importance.png}\\
+{\small Figure 1G. Mean decrease in pooled macro F1 after shuffling each predictor within held-out folds. Error bars show one standard deviation over 40 shuffles.}
+\end{minipage}
+\end{center}
 }
 
 \newcommand{\PropagationResults}{The selected curve combines partial pooling at penalty 0.0025 with fixed atmospheric absorption using median $Q_{50}$ by call. The three medians are 908.0, 864.5 and 844.5 Hz for flat, modulated and two-voice calls. Interior and forward RMSE are 0.045319 and 0.10249, compared with 0.045466 and 0.10703 for the matched no-absorption fit. The paired forward change versus the matched ablation is $-0.004548$ (95\% interval $[-0.004818,-0.004223]$). The selected curve still overpredicts two-voice fidelity at 256 m by 0.196 in forward validation. The Fpeak variant gives 0.045322 and 0.10262. Both variants pass the frozen comparisons. The interior-first rule selects $Q_{50}$ by a very small point difference, and the two frequency proxies should be interpreted as closely competing assumptions. These validation results use the fixed weather reference. Using the False Bay weather alone increases median 0.50 radii by 0.6--1.5 m. The joint weather and refit scenarios give the threshold distributions below.
