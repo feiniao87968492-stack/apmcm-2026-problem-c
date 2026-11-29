@@ -10,5 +10,10 @@
   "groups": [
     "endpoint",
     "stimulus"
-  ]
+  ],
+  "palette": {
+    "Natural": "#EFD6B3",
+    "Control": "#ACCFCA"
+  },
+  "dpi": 300
 }
