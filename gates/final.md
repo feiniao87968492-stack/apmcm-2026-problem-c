@@ -460,3 +460,10 @@ Two pdflatex passes from a Git archive of 2023fac used SOURCE_DATE_EPOCH=1795731
 Commit 8a62821 produces five independent 300 dpi figures with matching CSVs and metadata. I compared every plotted feature and call subset with Data01 and checked the three unmeasured class-feature cells. Pixel checks verified the requested palette. The default entry point from a clean Git archive reproduced all 18 Figure 1 files byte for byte, including the classification diagnostics. The Q1 validation tables match 6c23314 exactly.
 
 A two-pass Git archive build used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log contains no warnings or box diagnostics. Poppler renders show Figures 1A–1D on page 4 and Figures 1E–1F on page 5. Body and references occupy pages 3–17, and the anonymous PDF retains all 82 source listings. PDF SHA-256 is 3d2ac1f772c6038916af7cf5bc10dd23fa0752cee05d8f5041e5d414589b5b9d. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
+
+
+## Issue 4 grouped legends and final layout
+
+Source commit b1fe8b1 adds shared three-color legends above the spectral-quartile and fundamental plots and labels the feature groups on the vertical axes. The five independent figures use horizontal boxes and original units. Data01 checks matched every plotted value and the three unmeasured cells. The diagnostic PNG, CSV and metadata match 6c23314 byte for byte.
+
+The default entry point reproduced all 18 Figure 1 files from a clean Git archive. Two pdflatex passes with SOURCE_DATE_EPOCH=1795731780 produced the anonymous PDF with no warnings or box diagnostics in the final log. Poppler renders verified the figures on pages 4–5. Body and references occupy pages 3–17. PDF SHA-256 is c229db8698207c94d286fe5b3ffbc4909d773cc59fa9cbe7cec972294dcc6ee5. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
