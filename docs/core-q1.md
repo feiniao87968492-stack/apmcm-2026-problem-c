@@ -20,3 +20,5 @@ F02 is recorded for all 24 two-voice recordings and for none of the other 84. Pu
 ## What drives held-out classifications
 
 We shuffled each physical predictor 40 times within the held-out recording folds, keeping the selected forest and its fold settings fixed. Normalized peak position, log first fundamental and log peak-to-fundamental ratio give mean pooled macro F1 decreases of 0.069, 0.048 and 0.042, respectively. The figure reports the standard deviation across shuffles. These summaries depend on the fitted ensemble and on the observed relationships among the predictors. [Frozen design](model-spec.md#antigravity-4-manuscript-figures-and-archive-checks) ? [Figure](../results/core_figure1_diagnostics.png) ? [Plotted data](../results/core_figure1_diagnostics.csv)
+
+Figures 1A?1E show five horizontal boxplots in the original units. Each feature lists flat, modulated and two-voice calls from top to bottom. NA identifies an unmeasured class. [Figure index and source data](../figures/figure-index.md)

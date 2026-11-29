@@ -10,7 +10,7 @@
   "features": [
     "PulseRate"
   ],
-  "unit": "pulses/s",
+  "unit": "Pulses/s",
   "orientation": "horizontal",
   "call_order": [
     "flat",

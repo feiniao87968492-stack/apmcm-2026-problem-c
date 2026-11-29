@@ -178,28 +178,27 @@ def held_out_importance(predictors, feature_names, fits, actual, decisions, clas
 def plot_distributions(frame, classes, output):
     import json
     import matplotlib.pyplot as plt
+    from matplotlib.patches import Patch
 
     colors = ("#ecb66b", "#7cc0ce", "#ec8e5a")
     names = ("Flat", "Modulated", "Two-voice")
     figures = (
         ("core_figure1_duration", ("Duration",), "Duration (s)"),
         ("core_figure1_peak", ("Fpeak",), "Peak frequency (Hz)"),
-        ("core_figure1_pulse", ("PulseRate",), "Pulse rate (pulses/s)"),
+        ("core_figure1_pulse", ("PulseRate",), "Pulse rate (Pulses/s)"),
         ("core_figure1", ("Q25", "Q50", "Q75"), "Spectral quartiles (Hz)"),
         ("core_figure1_fundamentals", ("F01", "F02"), "Fundamental frequency (Hz)"),
     )
     for stem, features, label in figures:
+        grouped = len(features) > 1
         fig, ax = plt.subplots(figsize=(5.7, .85 + .42*len(features)*3), layout="constrained")
-        rows, positions, ticks, tick_colors = [], [], [], []
+        rows = []
         unit = label.rsplit(" (", 1)[1][:-1]
         for i, feature in enumerate(features):
             if i:
                 ax.axhline(4*i-1, color="#dddddd", linewidth=.7)
-            for j, (call, name, color) in enumerate(zip(classes, names, colors)):
+            for j, (call, color) in enumerate(zip(classes, colors)):
                 y = 4*i + j
-                positions.append(y)
-                ticks.append(f"{feature}  {name}" if len(features) > 1 else name)
-                tick_colors.append(color)
                 values = frame.loc[frame.CallType.eq(call), feature].dropna().to_numpy()
                 if len(values):
                     ax.boxplot(values, positions=[y], orientation="horizontal", widths=.55,
@@ -213,12 +212,22 @@ def plot_distributions(frame, classes, output):
                             va="center", color="#333333")
                     rows.append(dict(feature=feature, call=call, value=None,
                                      unit=unit, status="unmeasured"))
-        ax.set(xlabel=label, yticks=positions, yticklabels=ticks,
-               ylim=(positions[-1]+.65, -.65), facecolor="white")
-        for tick, color in zip(ax.yaxis.get_major_ticks(), tick_colors):
-            tick.tick1line.set_markeredgecolor(color)
-            tick.tick1line.set_markersize(5)
-            tick.tick1line.set_markeredgewidth(3)
+        ax.set(xlabel=label, ylim=(4*(len(features)-1)+2.65, -.65), facecolor="white")
+        if grouped:
+            feature_labels = {"F01": "First fundamental (F01)", "F02": "Second fundamental (F02)"}
+            ax.set_yticks([4*i+1 for i in range(len(features))],
+                          [feature_labels.get(feature, feature) for feature in features])
+            ax.tick_params(axis="y", length=0, pad=6)
+            ax.legend(handles=[Patch(facecolor=color, edgecolor="#333333", label=name)
+                               for name, color in zip(names, colors)],
+                      loc="lower left", bbox_to_anchor=(0, 1.01), ncols=3,
+                      frameon=False, borderaxespad=0)
+        else:
+            ax.set_yticks(range(len(names)), names)
+            for tick, color in zip(ax.yaxis.get_major_ticks(), colors):
+                tick.tick1line.set_markeredgecolor(color)
+                tick.tick1line.set_markersize(5)
+                tick.tick1line.set_markeredgewidth(3)
         ax.spines[["top", "right"]].set_visible(False)
         ax.grid(axis="x", color="#e7e7e7", linewidth=.7)
         ax.set_axisbelow(True)
