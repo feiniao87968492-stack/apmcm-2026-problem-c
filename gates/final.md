@@ -446,3 +446,10 @@ A two-pass archive build with SOURCE_DATE_EPOCH=1795731780 produced a 217-page a
 The default entry point from a clean Git archive of 4e0a3d1 and a separate core_q2.run replay regenerated Figure 2. The plotted CSV matches 124d487 byte for byte. PNG pixels and metadata confirm the three call colors and four threshold colors. The Poppler render of page 6 shows the updated lines and caption.
 
 Two pdflatex passes from an archive of 11178a2 used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log has no warnings or box diagnostics. The anonymous PDF has body and references on pages 3–16 and all 82 Python listings. PDF SHA-256 is 80bf6e0ac8f511656b4762de11111f46a8113dc1945e0262eab3def0915cfe4b. [Figure metadata](../results/core_q2_propagation.meta.json) · [Anonymous PDF](../paper/main.pdf)
+
+
+## Issue 3 propagation figure without scatter
+
+The default entry point from a clean Git archive of ab851a3 and a separate core_q2.run replay reproduced the Figure 2 PNG, metadata and CSV byte for byte. The CSV also matches c1c0ebd byte for byte, including the empirical_equal_weight column used by playback_endpoints.py. The Poppler render of page 6 shows the three fitted curves, their 95% interval bands and the four threshold lines. All seven colors from Issue 2 were verified in the PNG and metadata.
+
+Two pdflatex passes from a Git archive of 2023fac used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log contains no warnings or box diagnostics. The anonymous PDF has body and references on pages 3–16 and includes all 82 Python listings. PDF SHA-256 is 6fb9ba4071d11bf00d5c3d43d3ebe5d3a874e0b73c6ef74089241f196c99a555. [Figure metadata](../results/core_q2_propagation.meta.json) · [Anonymous PDF](../paper/main.pdf)
