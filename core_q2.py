@@ -260,7 +260,6 @@ def plot_propagation(output, curves, selected):
                             alpha=.16, linewidth=0)
             ax.plot(part.distance_m, part.fidelity, color=color, linestyle=style, label=label,
                     linewidth=1.9)
-            ax.scatter(part.distance_m, part.empirical_equal_weight, color=color, s=14, zorder=3)
         for threshold, label in THRESHOLDS.items():
             ax.axhline(threshold, color=threshold_colors[threshold],
                        linestyle="--" if threshold == .70 else ":", linewidth=1.15)
@@ -279,7 +278,7 @@ def plot_propagation(output, curves, selected):
         inputs=["Data01*.csv", *[f"Data{n:02d}*.csv" for n in range(3, 12)]],
         distance_unit="m", selected_model=selected, thresholds=THRESHOLDS,
         palette=dict(zip(labels, colors)), threshold_colors=threshold_colors,
-        marks="Points are empirical equal-weight correlations. Lines use the production fit.",
+        marks="Lines show the production fit. Empirical equal-weight correlations remain in the CSV for downstream checks.",
         uncertainty=q2.BOOTSTRAP_NOTE, interval="95% pointwise row-resampling bands",
         seed=SEED, bootstrap_draws=DRAWS, source_data="core_q2_propagation.csv",
     )
