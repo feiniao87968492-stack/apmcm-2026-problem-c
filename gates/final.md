@@ -473,3 +473,9 @@ The default entry point reproduced all 18 Figure 1 files from a clean Git archiv
 The Q1 run at d6dcdbc reproduced all nine held-out confusion counts and all six permutation means, standard deviations and repeat counts from 212ec30. Figure 1F and Figure 1G each have a PNG, CSV and metadata file. Pixel checks confirmed the six importance colors in top-to-bottom order and the zero-reference color.
 
 The archive of 7e29185 built in two pdflatex passes with SOURCE_DATE_EPOCH=1795731780. The final log contains no warnings or box diagnostics. The Poppler render confirms both figures are legible on page 5. The anonymous PDF has body and references on pages 3–17 and includes all 82 source listings. PDF SHA-256 is dff334bb6717bd6ba537eb05434d91fff465aa1efde6fd3cfab136859942257e. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
+
+## Issue 6 playback timing palette
+
+A clean archive of 6c42b19 reproduced Figure 3 through the default entry point. The plot CSV matches 26dfa46 byte for byte, as do the regenerated core Q4 tables and Figure 4 files. PNG pixel checks confirmed both specified colors in each of the four panels at 300 dpi. The existing caption describes the timing models shown.
+
+Two pdflatex passes from an archive of 4ce74ea used SOURCE_DATE_EPOCH=1795731780. The final log contains no warnings or box diagnostics. The Poppler render confirms Figure 3 is legible on page 10. Body and references occupy pages 3–17, and the anonymous PDF includes all 82 source listings. PDF SHA-256 is 580d9d2df8ca653e9b8007337c8b216a02a178453998bba4bc308895af569463. [Figure metadata](../results/core_figure3.meta.json) · [Anonymous PDF](../paper/main.pdf)
