@@ -467,3 +467,9 @@ A two-pass Git archive build used SOURCE_DATE_EPOCH=1795731780. The final LaTeX 
 Source commit b1fe8b1 adds shared three-color legends above the spectral-quartile and fundamental plots and labels the feature groups on the vertical axes. The five independent figures use horizontal boxes and original units. Data01 checks matched every plotted value and the three unmeasured cells. The diagnostic PNG, CSV and metadata match 6c23314 byte for byte.
 
 The default entry point reproduced all 18 Figure 1 files from a clean Git archive. Two pdflatex passes with SOURCE_DATE_EPOCH=1795731780 produced the anonymous PDF with no warnings or box diagnostics in the final log. Poppler renders verified the figures on pages 4–5. Body and references occupy pages 3–17. PDF SHA-256 is c229db8698207c94d286fe5b3ffbc4909d773cc59fa9cbe7cec972294dcc6ee5. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
+
+## Issue 5 separate classification diagnostics
+
+The Q1 run at d6dcdbc reproduced all nine held-out confusion counts and all six permutation means, standard deviations and repeat counts from 212ec30. Figure 1F and Figure 1G each have a PNG, CSV and metadata file. Pixel checks confirmed the six importance colors in top-to-bottom order and the zero-reference color.
+
+The archive of 7e29185 built in two pdflatex passes with SOURCE_DATE_EPOCH=1795731780. The final log contains no warnings or box diagnostics. The Poppler render confirms both figures are legible on page 5. The anonymous PDF has body and references on pages 3–17 and includes all 82 source listings. PDF SHA-256 is dff334bb6717bd6ba537eb05434d91fff465aa1efde6fd3cfab136859942257e. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
