@@ -453,3 +453,10 @@ Two pdflatex passes from an archive of 11178a2 used SOURCE_DATE_EPOCH=1795731780
 The default entry point from a clean Git archive of ab851a3 and a separate core_q2.run replay reproduced the Figure 2 PNG, metadata and CSV byte for byte. The CSV also matches c1c0ebd byte for byte, including the empirical_equal_weight column used by playback_endpoints.py. The Poppler render of page 6 shows the three fitted curves, their 95% interval bands and the four threshold lines. All seven colors from Issue 2 were verified in the PNG and metadata.
 
 Two pdflatex passes from a Git archive of 2023fac used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log contains no warnings or box diagnostics. The anonymous PDF has body and references on pages 3–16 and includes all 82 Python listings. PDF SHA-256 is 6fb9ba4071d11bf00d5c3d43d3ebe5d3a874e0b73c6ef74089241f196c99a555. [Figure metadata](../results/core_q2_propagation.meta.json) · [Anonymous PDF](../paper/main.pdf)
+
+
+## Issue 4 horizontal acoustic distributions
+
+Commit 8a62821 produces five independent 300 dpi figures with matching CSVs and metadata. I compared every plotted feature and call subset with Data01 and checked the three unmeasured class-feature cells. Pixel checks verified the requested palette. The default entry point from a clean Git archive reproduced all 18 Figure 1 files byte for byte, including the classification diagnostics. The Q1 validation tables match 6c23314 exactly.
+
+A two-pass Git archive build used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log contains no warnings or box diagnostics. Poppler renders show Figures 1A–1D on page 4 and Figures 1E–1F on page 5. Body and references occupy pages 3–17, and the anonymous PDF retains all 82 source listings. PDF SHA-256 is 3d2ac1f772c6038916af7cf5bc10dd23fa0752cee05d8f5041e5d414589b5b9d. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
