@@ -175,66 +175,110 @@ def held_out_importance(predictors, feature_names, fits, actual, decisions, clas
     return records
 
 
+def plot_distributions(frame, classes, output):
+    import json
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import Patch
+
+    colors = ("#ecb66b", "#7cc0ce", "#ec8e5a")
+    names = ("Flat", "Modulated", "Two-voice")
+    series = (
+        ("core_figure1", (
+            (("Q25", "Q50", "Q75", "Fpeak"), ("Q25", "Q50", "Q75", "Peak"), "Frequency (Hz)"),
+            (("Duration",), ("Call duration",), "Seconds (s)"),
+            (("PulseRate",), ("Pulse rate",), "Pulses/s"),
+        ), (8.8, 3.55), (2.5, 1, 1)),
+        ("core_figure1_fundamentals", (
+            (("F01", "F02"), ("First fundamental", "Second fundamental"), "Frequency (Hz)"),
+        ), (6.1, 3.35), (1,)),
+    )
+    for stem, panels, size, widths in series:
+        fig, axes = plt.subplots(1, len(panels), figsize=size, squeeze=False,
+                                 layout="constrained", gridspec_kw={"width_ratios": widths})
+        rows = []
+        for ax, (features, labels, unit) in zip(axes[0], panels):
+            for i, feature in enumerate(features):
+                for j, (call, color) in enumerate(zip(classes, colors)):
+                    values = frame.loc[frame.CallType.eq(call), feature].dropna().to_numpy()
+                    x = i + .25 * (j - 1)
+                    if len(values):
+                        ax.boxplot(values, positions=[x], widths=.19, whis=(0, 100),
+                                   patch_artist=True, manage_ticks=False,
+                                   boxprops={"facecolor": color, "edgecolor": "#333333"},
+                                   medianprops={"color": "#222222", "linewidth": 1.25})
+                        rows.extend(dict(feature=feature, call=call, value=value,
+                                         unit=unit, status="observed") for value in values)
+                    else:
+                        ax.text(x, -.05, "NA", transform=ax.get_xaxis_transform(),
+                                ha="center", va="top", color="#333333", fontsize=7)
+                        rows.append(dict(feature=feature, call=call, value=None,
+                                         unit=unit, status="unmeasured"))
+            ax.set(xticks=range(len(features)), xticklabels=labels, ylabel=unit,
+                   xlim=(-.53, len(features)-.47), facecolor="white")
+            ax.tick_params(axis="x", length=0, pad=17)
+            ax.spines[["top", "right"]].set_visible(False)
+            ax.grid(axis="y", color="#e7e7e7", linewidth=.7)
+            ax.set_axisbelow(True)
+        axes[0, 0].legend(handles=[Patch(facecolor=c, edgecolor="#555555", label=n)
+                                   for c, n in zip(colors, names)],
+                          loc="upper left", ncols=3, fontsize=8, frameon=False)
+        fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
+        plt.close(fig)
+        pd.DataFrame(rows).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
+        (output / f"{stem}.meta.json").write_text(json.dumps(
+            dict(data=f"{stem}.csv", source="Data01", dpi=300, palette=dict(zip(names, colors)),
+                 panels=[dict(features=features, unit=unit) for features, _, unit in panels],
+                 box="Median and interquartile range", whiskers="Minimum and maximum",
+                 missing="NA marks a class with no observed values"), indent=2) + "\n",
+            encoding="utf-8", newline="\n")
+
+
 def plot_decisions(frame, actual, hard, classes, selected, importance, output):
     import json
     import matplotlib.pyplot as plt
+    from matplotlib.colors import LinearSegmentedColormap
     from sklearn.metrics import confusion_matrix
 
+    plot_distributions(frame, classes, output)
     counts = confusion_matrix(actual, hard, labels=classes)
-    features = (*FEATURES, "F02", "PulseRate")
-    labels = ("Duration", "First fundamental", "Peak frequency", "Spectral Q25",
-              "Spectral Q50", "Spectral Q75", "Second fundamental", "Pulse rate")
-    colors = ("#17686a", "#ae542b", "#634892")
     names = ("Flat", "Modulated", "Two-voice")
-    fig, (dist, ax, rank) = plt.subplots(1, 3, figsize=(9.5, 3.65), layout="constrained",
-                                         gridspec_kw={"width_ratios": (1.25, 1, 1.25)})
-    rows = []
-    for i, feature in enumerate(features):
-        quartiles = frame.groupby("CallType")[feature].quantile([.25, .5, .75]).unstack()
-        start = quartiles[.25].min()
-        width = quartiles[.75].max() - start
-        for j, (call, color, name) in enumerate(zip(classes, colors, names)):
-            low, middle, high = quartiles.loc[call]
-            if not np.isfinite(middle):
-                continue
-            dist.errorbar((middle-start)/width, i+.22*(j-1),
-                          xerr=[[(middle-low)/width], [(high-middle)/width]],
-                          color=color, fmt="o", markersize=3, capsize=2,
-                          label=name if i == 0 else None)
-            rows.append(dict(panel="distribution", feature=feature, call=call, count=frame.loc[
-                frame.CallType.eq(call), feature].count(), q25=low, median=middle, q75=high,
-                scale_origin=start, scale_width=width))
-    dist.set(yticks=range(len(labels)), yticklabels=labels, xlabel="Scaled median and IQR",
-             title="A  Acoustic features")
-    dist.invert_yaxis()
-    dist.legend(fontsize=7, loc="lower center", bbox_to_anchor=(.5, -.24), ncol=3, frameon=False)
+    colors = ("#ecb66b", "#7cc0ce", "#ec8e5a")
+    fig, (ax, rank) = plt.subplots(1, 2, figsize=(8.1, 2.65), layout="constrained")
+    for i, color in enumerate(colors):
+        ax.imshow(counts[i:i+1], cmap=LinearSegmentedColormap.from_list(names[i], ["white", color]),
+                  vmin=0, vmax=counts.max(), extent=(-.5, 2.5, i+.5, i-.5), aspect="auto")
+    ax.set(title="Grouped holdout", xticks=range(3), yticks=range(3),
+           xticklabels=names, yticklabels=names, xlabel="Predicted call", ylabel="Recorded call",
+           xlim=(-.5, 2.5), ylim=(2.5, -.5))
     for i, j in np.ndindex(counts.shape):
-        rows.append(dict(panel="confusion", call=classes[i], predicted=classes[j], count=counts[i, j]))
-    pd.DataFrame([*rows, *importance]).to_csv(output / "core_figure1.csv", index=False, lineterminator="\n")
-    (output / "core_figure1.meta.json").write_text(json.dumps(
-        dict(data="core_figure1.csv", model=selected,
-             distribution="Observed medians and quartiles on a common scale within each feature",
-             confusion="Counts of held-out recordings by recorded and predicted class",
-             importance="Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
-             importance_seed=20261211),
-        indent=2) + "\n", encoding="utf-8", newline="\n")
-    ax.imshow(counts, cmap="Blues", vmin=0, aspect="auto")
-    ax.set(title="B  Grouped holdout", xticks=range(3), yticks=range(3), yticklabels=names,
-           xlabel="Predicted call", ylabel="Recorded call")
-    ax.set_xticklabels(("Flat", "Mod.", "Two-v."), fontsize=9)
-    ax.tick_params(axis="y", labelsize=9)
-    for i, j in np.ndindex(counts.shape):
-        ax.text(j, i, str(counts[i, j]), ha="center", va="center",
-                color="white" if counts[i, j] > .58*counts.max() else "#172332")
+        ax.text(j, i, str(counts[i, j]), ha="center", va="center", color="#222222")
     ranked = pd.DataFrame(importance).sort_values("mean_f1_decrease")
     rank.axvline(0, color="#a1a6ad", linewidth=.75)
     rank.errorbar(ranked.mean_f1_decrease, range(len(ranked)), xerr=ranked.shuffle_sd,
-                  fmt="o", color="#17686a", markersize=4, capsize=2)
-    rank.set(title="C  Feature importance", xlabel="Macro F1 decrease",
+                  fmt="o", color="#333333", markersize=4, capsize=2)
+    rank.set(title="Feature importance", xlabel="Macro F1 decrease",
              yticks=range(len(ranked)), yticklabels=ranked.feature)
-    for panel in (dist, rank):
+    for panel in (ax, rank):
         panel.spines[["top", "right"]].set_visible(False)
-        panel.tick_params(axis="y", labelsize=8)
-    with plt.rc_context({"pdf.fonttype": 42, "ps.fonttype": 42}):
-        fig.savefig(output / "core_figure1.png", dpi=300)
+    stem = "core_figure1_diagnostics"
+    fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
     plt.close(fig)
+    rows = [dict(panel="confusion", call=classes[i], predicted=classes[j], count=counts[i, j])
+            for i, j in np.ndindex(counts.shape)]
+    pd.DataFrame([*rows, *importance]).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
+    (output / f"{stem}.meta.json").write_text(json.dumps(
+        dict(data=f"{stem}.csv", model=selected, dpi=300, palette=dict(zip(names, colors)),
+             confusion="Counts of held-out recordings by recorded and predicted class",
+             importance="Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
+             importance_seed=20261211), indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    from argparse import ArgumentParser
+    from pathlib import Path
+
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--data", required=True, type=Path)
+    parser.add_argument("--output", default=Path("results"), type=Path)
+    args = parser.parse_args()
+    run(args.data, args.output)

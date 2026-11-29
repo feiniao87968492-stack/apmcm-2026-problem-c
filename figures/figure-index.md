@@ -4,9 +4,11 @@ Each stem identifies a PNG figure, the plotted CSV and a same-stem metadata JSON
 
 | Figure | Stem | Evidence |
 |---|---|---|
-| 1 | q1_acoustics | Recording features, grouped classification and permutation results |
-| 2 | physical_q2_curves | Equal-weight points, adopted attenuation and conditional interval, archived isotonic comparison |
-| 3 | q3_response_curve | Standardized any-response versus distance |
-| 4 | q4_loss_comparison | Common cutoff, shared acoustic loss and alternate response links |
-| 5 | q3_behavior_masks | Eight grouped response combinations under matched conditions |
-| 6 | q4_scenarios | Integrated effectiveness under clean and modeled disturbance scenarios |
+| 1A | core_figure1 | Observed spectral quartiles, peak frequency, duration and pulse rate in original units |
+| 1B | core_figure1_fundamentals | Observed first and second fundamentals in Hz |
+| 1C | core_figure1_diagnostics | Grouped holdout confusion and held-out permutation importance |
+| 2 | core_q2_propagation | Partially pooled calibration curves and fidelity thresholds |
+| 3 | core_figure3 | Observable response timing and factorized planning risk |
+| 4 | mechanistic_ranges | Acoustic and timely-response radii across weather and noise scenarios |
+| 5 | core_figure5 | Matched-power band-limited noise contrasts across input SNRs |
+| 6 | core_figure6 | Pair allocation, expected responders and archived acoustic loss limits |

@@ -1,0 +1,13 @@
+{
+  "data": "core_figure1_diagnostics.csv",
+  "model": "physical_balanced",
+  "dpi": 300,
+  "palette": {
+    "Flat": "#ecb66b",
+    "Modulated": "#7cc0ce",
+    "Two-voice": "#ec8e5a"
+  },
+  "confusion": "Counts of held-out recordings by recorded and predicted class",
+  "importance": "Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
+  "importance_seed": 20261211
+}

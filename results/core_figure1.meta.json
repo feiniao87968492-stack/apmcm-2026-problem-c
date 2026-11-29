@@ -1,8 +1,36 @@
 {
   "data": "core_figure1.csv",
-  "model": "physical_balanced",
-  "distribution": "Observed medians and quartiles on a common scale within each feature",
-  "confusion": "Counts of held-out recordings by recorded and predicted class",
-  "importance": "Pooled held-out macro F1 decrease, mean and SD of 40 within-fold shuffles",
-  "importance_seed": 20261211
+  "source": "Data01",
+  "dpi": 300,
+  "palette": {
+    "Flat": "#ecb66b",
+    "Modulated": "#7cc0ce",
+    "Two-voice": "#ec8e5a"
+  },
+  "panels": [
+    {
+      "features": [
+        "Q25",
+        "Q50",
+        "Q75",
+        "Fpeak"
+      ],
+      "unit": "Frequency (Hz)"
+    },
+    {
+      "features": [
+        "Duration"
+      ],
+      "unit": "Seconds (s)"
+    },
+    {
+      "features": [
+        "PulseRate"
+      ],
+      "unit": "Pulses/s"
+    }
+  ],
+  "box": "Median and interquartile range",
+  "whiskers": "Minimum and maximum",
+  "missing": "NA marks a class with no observed values"
 }

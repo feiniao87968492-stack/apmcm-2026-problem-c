@@ -18,7 +18,20 @@ Table 1. Pooled recording-group holdout scores.
 \end{center}
 The selected balanced physical forest gains 0.189 macro F1 (paired 95\% interval 0.068--0.310). Two-voice precision is 13/34, compared with 2/8 for logistic. Summed Brier is 0.588, below the training-prevalence value of 0.664. F02 is present for the 24 two-voice recordings alone, and pulse rate is absent from all 44 flat recordings. Both fields are excluded from prediction. Shuffling the normalized peak position gives the largest mean held-out macro F1 reduction (0.069), followed by the log first fundamental (0.048) and the log peak-to-fundamental ratio (0.042). These quantities describe dependence of the fitted decisions on the observed feature coordinates. Frequency measures also motivate the Q2 absorption comparison. \coreevidence{docs/core-q1.md}{Classification evidence}.
 
-\begin{center}\begin{minipage}{.94\linewidth}\centering\includegraphics[width=\linewidth]{core_figure1.png}\\{\small Figure 1. (A) Observed medians and interquartile ranges on a common scale within each acoustic feature. (B) Held-out decisions from the balanced physical forest. (C) Mean decrease in pooled macro F1 after shuffling each predictor within the held-out folds. Whiskers show one standard deviation over 40 shuffles.}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{.98\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1.png}\\
+{\small Figure 1A. Spectral quartiles and peak frequency share a frequency axis. Duration and pulse rate have separate axes in their original units. Boxes show medians and interquartile ranges, and whiskers span the observed minima and maxima. NA marks unmeasured flat-call pulse rates.}
+\end{minipage}\end{center}
+
+\begin{center}\begin{minipage}{.76\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_fundamentals.png}\\
+{\small Figure 1B. First and second fundamentals on a common frequency axis. Second fundamental was recorded only for two-voice calls. NA marks the unmeasured classes.}
+\end{minipage}\end{center}
+
+\begin{center}\begin{minipage}{.94\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure1_diagnostics.png}\\
+{\small Figure 1C. Held-out decisions from the balanced physical forest and mean decrease in pooled macro F1 after shuffling each predictor within held-out folds. Whiskers show one standard deviation over 40 shuffles.}
+\end{minipage}\end{center}
 }
 
 \newcommand{\PropagationResults}{The selected curve combines partial pooling at penalty 0.0025 with fixed atmospheric absorption using median $Q_{50}$ by call. The three medians are 908.0, 864.5 and 844.5 Hz for flat, modulated and two-voice calls. Interior and forward RMSE are 0.045319 and 0.10249, compared with 0.045466 and 0.10703 for the matched no-absorption fit. The paired forward change versus the matched ablation is $-0.004548$ (95\% interval $[-0.004818,-0.004223]$). The selected curve still overpredicts two-voice fidelity at 256 m by 0.196 in forward validation. The Fpeak variant gives 0.045322 and 0.10262. Both variants pass the frozen comparisons. The interior-first rule selects $Q_{50}$ by a very small point difference, and the two frequency proxies should be interpreted as closely competing assumptions. These validation results use the fixed weather reference. Using the False Bay weather alone increases median 0.50 radii by 0.6--1.5 m. The joint weather and refit scenarios give the threshold distributions below.
