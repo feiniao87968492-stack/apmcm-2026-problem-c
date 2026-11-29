@@ -47,27 +47,31 @@ def run(output):
     timing = behavior.query("family == 'timing' and endpoint == 'Any' and selected and distance_m == 100")
     timing_plot = behavior.query("family == 'timing' and selected and distance_m == 100 and call == 'tv'")
     timing_plot.to_csv(output / "core_figure3.csv", index=False, lineterminator="\n")
+    palette = {"Natural": "#EFD6B3", "Control": "#ACCFCA"}
+    dpi = 300
     fig, axes = plt.subplots(1, 4, figsize=(9, 2.8), sharey=True, layout="constrained")
     for ax, endpoint, label in zip(axes, ("Any", "HeadsUp", "Vocal", "Approach"),
                                    ("Any response", "Head raising", "Vocalizing", "Approach")):
         data = timing_plot.loc[timing_plot.endpoint.eq(endpoint)]
-        for stimulus, style, color, name in (("call", "-", "#17686a", "Natural"),
-                                              ("control", "--", "#ae542b", "Control")):
+        for stimulus, style, name in (("call", "-", "Natural"), ("control", "--", "Control")):
+            color = palette[name]
             group = data.loc[data.stimulus.eq(stimulus)].sort_values("window_s")
-            ax.step(group.window_s, group.probability, where="post", color=color, ls=style, label=name)
-            ax.scatter(group.window_s, group.probability, color=color, s=12)
+            ax.step(group.window_s, group.probability, where="post", color=color,
+                    ls=style, linewidth=2.2, label=name)
+            ax.scatter(group.window_s, group.probability, color=color, s=22,
+                       edgecolors="#798581", linewidths=.4)
         ax.set(title=label, xlabel="Window (s)", xticks=(0, 15, 30, 60), ylim=(0, .72))
         ax.spines[["top", "right"]].set_visible(False)
     axes[0].set_ylabel("Cumulative response probability")
     axes[0].legend(fontsize=7)
     fig.suptitle("Two-voice at 100 m: any response uses the Q4 timing model", fontsize=11)
-    fig.savefig(output / "core_figure3.png", dpi=240)
+    fig.savefig(output / "core_figure3.png", dpi=dpi, facecolor="white")
     plt.close(fig)
     (output / "core_figure3.meta.json").write_text(json.dumps(
         dict(data="core_figure3.csv", x="window_s", y="probability",
              display_rows={"distance_m": 100, "call": "tv"},
              estimand="Selected planning timing for any response and validated timing for individual behaviors",
-             groups=["endpoint", "stimulus"]), indent=2) + "\n", encoding="utf-8", newline="\n")
+             groups=["endpoint", "stimulus"], palette=palette, dpi=dpi), indent=2) + "\n", encoding="utf-8", newline="\n")
 
     distance = np.arange(20., 150.5, .5)
     acoustic = acoustic.loc[acoustic.distance_m.isin(distance)].set_index(["model", "call", "distance_m"]).sort_index()
