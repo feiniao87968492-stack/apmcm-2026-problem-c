@@ -439,3 +439,10 @@ Two separate Git archives of `342e000` produced identical anonymous PDFs after t
 Commit 2e1a3cd uses boxes and full-range whiskers in original units for the eight measured acoustic variables. Raw-value checks against Data01 verified every class-feature cell, including the three cells with no observations. The grouped confusion counts and permutation scores match 5c9ed9e exactly. The three panels each have a matching CSV and metadata file. The default entry point reproduced all nine Figure 1 artifacts byte for byte from a clean Git archive.
 
 A two-pass archive build with SOURCE_DATE_EPOCH=1795731780 produced a 217-page anonymous PDF with body and references on pages 3–16 and all 82 tracked Python listings. Poppler rendering verified the three Figure 1 panels on page 4. The second LaTeX pass reported no warnings or box diagnostics. PDF SHA-256 is f70240a2d3d85f74ffb38a24ec1111c0bb52840a58612f79bb2052a5e25cbc6b. [Figure index](../figures/figure-index.md) · [Anonymous PDF](../paper/main.pdf)
+
+
+## Issue 2 propagation figure palette
+
+The default entry point from a clean Git archive of 4e0a3d1 and a separate core_q2.run replay regenerated Figure 2. The plotted CSV matches 124d487 byte for byte. PNG pixels and metadata confirm the three call colors and four threshold colors. The Poppler render of page 6 shows the updated lines and caption.
+
+Two pdflatex passes from an archive of 11178a2 used SOURCE_DATE_EPOCH=1795731780. The final LaTeX log has no warnings or box diagnostics. The anonymous PDF has body and references on pages 3–16 and all 82 Python listings. PDF SHA-256 is 80bf6e0ac8f511656b4762de11111f46a8113dc1945e0262eab3def0915cfe4b. [Figure metadata](../results/core_q2_propagation.meta.json) · [Anonymous PDF](../paper/main.pdf)
