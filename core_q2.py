@@ -249,7 +249,8 @@ def plot_propagation(output, curves, selected):
 
     table = curves[curves.selected].drop(columns="selected")
     labels = ("Flat", "Modulated", "Two-voice")
-    colors = ("#0072B2", "#D55E00", "#009E73")
+    colors = ("#ec8e5a", "#dcc992", "#4098ac")
+    threshold_colors = {0.40: "#bfdfd2", 0.50: "#ACCFCA", 0.60: "#96BABF", 0.70: "#83B5BC"}
     with plt.rc_context({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "font.family": "DejaVu Sans"}):
         fig, ax = plt.subplots(figsize=(6.25, 3.65), layout="constrained")
@@ -261,8 +262,8 @@ def plot_propagation(output, curves, selected):
                     linewidth=1.9)
             ax.scatter(part.distance_m, part.empirical_equal_weight, color=color, s=14, zorder=3)
         for threshold, label in THRESHOLDS.items():
-            ax.axhline(threshold, color="#787878", linestyle="--" if threshold == .70 else ":",
-                       linewidth=.8)
+            ax.axhline(threshold, color=threshold_colors[threshold],
+                       linestyle="--" if threshold == .70 else ":", linewidth=1.15)
             ax.text(.01, threshold+.011, f"{label} {threshold:.2f}", color="#424242",
                     transform=ax.get_yaxis_transform(), fontsize=7,
                     bbox={"facecolor": "white", "edgecolor": "none", "pad": .4})
@@ -277,6 +278,7 @@ def plot_propagation(output, curves, selected):
     metadata = dict(
         inputs=["Data01*.csv", *[f"Data{n:02d}*.csv" for n in range(3, 12)]],
         distance_unit="m", selected_model=selected, thresholds=THRESHOLDS,
+        palette=dict(zip(labels, colors)), threshold_colors=threshold_colors,
         marks="Points are empirical equal-weight correlations. Lines use the production fit.",
         uncertainty=q2.BOOTSTRAP_NOTE, interval="95% pointwise row-resampling bands",
         seed=SEED, bootstrap_draws=DRAWS, source_data="core_q2_propagation.csv",
