@@ -19,6 +19,17 @@
     "0.6": "Reliable",
     "0.7": "Sensitivity"
   },
+  "palette": {
+    "Flat": "#ec8e5a",
+    "Modulated": "#dcc992",
+    "Two-voice": "#4098ac"
+  },
+  "threshold_colors": {
+    "0.4": "#bfdfd2",
+    "0.5": "#ACCFCA",
+    "0.6": "#96BABF",
+    "0.7": "#83B5BC"
+  },
   "marks": "Points are empirical equal-weight correlations. Lines use the production fit.",
   "uncertainty": "Pointwise percentiles conditional on wide-row resampling. The original files lack independent experimental identifiers.",
   "interval": "95% pointwise row-resampling bands",
