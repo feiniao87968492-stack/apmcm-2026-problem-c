@@ -221,7 +221,8 @@ def plot_distributions(frame, classes, output):
             ax.set_axisbelow(True)
         axes[0, 0].legend(handles=[Patch(facecolor=c, edgecolor="#555555", label=n)
                                    for c, n in zip(colors, names)],
-                          loc="upper left", ncols=3, fontsize=8, frameon=False)
+                          loc="lower left", bbox_to_anchor=(0, 1.01),
+                          ncols=3, fontsize=8, frameon=False, borderaxespad=0)
         fig.savefig(output / f"{stem}.png", dpi=300, facecolor="white")
         plt.close(fig)
         pd.DataFrame(rows).to_csv(output / f"{stem}.csv", index=False, lineterminator="\n")
